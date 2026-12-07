@@ -37,7 +37,8 @@ public final class RTDataMaps {
         ).apply(i, EngineTuning::new));
     }
 
-    public static final DataMapType<Block, RailTuning> RAIL_TUNING = DataMapType.builder(ArcaneLocomotion.id("rail_tuning"), Registries.BLOCK, RailTuning.CODEC).build();
+    public static final DataMapType<Block, RailTuning> RAIL_TUNING = DataMapType.builder(ArcaneLocomotion.id("rail_tuning"), Registries.BLOCK, RailTuning.CODEC)
+            .synced(RailTuning.CODEC, false).build();
     public static final DataMapType<EntityType<?>, EngineTuning> ENGINE_TUNING = DataMapType.builder(ArcaneLocomotion.id("engine_tuning"), Registries.ENTITY_TYPE, EngineTuning.CODEC).build();
 
     private RTDataMaps() {

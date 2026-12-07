@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": "arcanelocomotion:red_nether_stone_bricks",
+    "C": "thaumaturge:salis_mundus"
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "result": {
+    "id": "arcanelocomotion:runed_red_nether_stone_bricks",
+    "count": 8
+  }
+}

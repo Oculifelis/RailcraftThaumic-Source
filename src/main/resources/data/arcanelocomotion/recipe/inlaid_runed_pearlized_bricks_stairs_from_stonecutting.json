@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:inlaid_runed_pearlized_bricks",
+  "result": {
+    "id": "arcanelocomotion:inlaid_runed_pearlized_bricks_stairs",
+    "count": 1
+  }
+}

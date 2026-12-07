@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:jaded_bricks",
+  "result": {
+    "id": "arcanelocomotion:jaded_bricks_wall",
+    "count": 1
+  }
+}

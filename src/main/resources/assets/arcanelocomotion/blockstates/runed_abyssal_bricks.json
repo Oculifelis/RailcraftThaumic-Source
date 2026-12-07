@@ -12,6 +12,30 @@
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_v3"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_v4"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_v5"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_v6"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_v7"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_v8"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_v9"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_v10"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_v11"
       }
     ]
   }

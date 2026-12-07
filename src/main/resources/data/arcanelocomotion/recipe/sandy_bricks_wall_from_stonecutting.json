@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:sandy_bricks",
+  "result": {
+    "id": "arcanelocomotion:sandy_bricks_wall",
+    "count": 1
+  }
+}

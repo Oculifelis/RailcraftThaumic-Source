@@ -9,7 +9,7 @@ displayName="${mod_name}"
 logoFile="arcanelocomotion_logo.png"
 logoBlur=false
 authors="Oculifelis"
-credits="Inspired by the Thaumcraft module of Railcraft 1.7.10 by CovertJaguar (all code and textures here are new). Railcraft Reborn by Sm0keySa1m0n, Edivad99 and contributors. Thaumaturge by Leclowndu93150 and contributors."
+credits="Inspired by the Thaumcraft module of Railcraft 1.7.10 by CovertJaguar. The code is new. Some textures recolor Railcraft Reborn's own. Railcraft Reborn by Sm0keySa1m0n, Edivad99 and contributors. Thaumaturge by Leclowndu93150 and contributors."
 description='''
 Brings back old Railcraft's Thaumcraft module for Railcraft Reborn and Thaumaturge:
 Thaumium and Void Metal crowbars, a Railcraft tab in the Thaumonomicon, aspects on Railcraft items and carts,
@@ -38,5 +38,11 @@ and the essentia-fired Thaumic Steam Locomotive that the original module left un
     modId="thaumaturge"
     type="required"
     versionRange="${thaumaturge_version_range}"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="fundamentum"
+    type="required"
+    versionRange="${fundamentum_version_range}"
     ordering="AFTER"
     side="BOTH"
