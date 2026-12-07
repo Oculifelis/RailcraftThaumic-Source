@@ -171,7 +171,39 @@ public final class RTRegistry {
             deco("greatwood_sleepers", Blocks.OAK_PLANKS),
             deco("runed_abyssal_bricks", Blocks.DEEPSLATE_BRICKS),
             deco("runed_quarried_bricks", Blocks.STONE_BRICKS),
-            deco("thaumium_banded_bricks", Blocks.STONE_BRICKS));
+            deco("thaumium_banded_bricks", Blocks.STONE_BRICKS),
+            // tread plate, the second look of each plating
+            deco("arcane_steel_tread_plating", Blocks.IRON_BLOCK),
+            deco("void_steel_tread_plating", Blocks.IRON_BLOCK),
+            // the nine old Railcraft stone colours, each plain and runed
+            deco("bleached_bone_bricks", Blocks.STONE_BRICKS),
+            deco("runed_bleached_bone_bricks", Blocks.STONE_BRICKS),
+            deco("bloodstained_bricks", Blocks.STONE_BRICKS),
+            deco("runed_bloodstained_bricks", Blocks.STONE_BRICKS),
+            deco("frostbound_bricks", Blocks.STONE_BRICKS),
+            deco("runed_frostbound_bricks", Blocks.STONE_BRICKS),
+            deco("infernal_bricks", Blocks.NETHER_BRICKS),
+            deco("runed_infernal_bricks", Blocks.NETHER_BRICKS),
+            deco("jaded_bricks", Blocks.STONE_BRICKS),
+            deco("runed_jaded_bricks", Blocks.STONE_BRICKS),
+            deco("nether_stone_bricks", Blocks.NETHER_BRICKS),
+            deco("runed_nether_stone_bricks", Blocks.NETHER_BRICKS),
+            deco("red_nether_stone_bricks", Blocks.NETHER_BRICKS),
+            deco("runed_red_nether_stone_bricks", Blocks.NETHER_BRICKS),
+            deco("pearlized_bricks", Blocks.STONE_BRICKS),
+            deco("runed_pearlized_bricks", Blocks.STONE_BRICKS),
+            deco("sandy_bricks", Blocks.STONE_BRICKS),
+            deco("runed_sandy_bricks", Blocks.STONE_BRICKS),
+            // the same stones runed with an inlay in a colour of their own
+            deco("inlaid_runed_bleached_bone_bricks", Blocks.STONE_BRICKS),
+            deco("inlaid_runed_bloodstained_bricks", Blocks.STONE_BRICKS),
+            deco("inlaid_runed_frostbound_bricks", Blocks.STONE_BRICKS),
+            deco("inlaid_runed_infernal_bricks", Blocks.NETHER_BRICKS),
+            deco("inlaid_runed_jaded_bricks", Blocks.STONE_BRICKS),
+            deco("inlaid_runed_nether_stone_bricks", Blocks.NETHER_BRICKS),
+            deco("inlaid_runed_red_nether_stone_bricks", Blocks.NETHER_BRICKS),
+            deco("inlaid_runed_pearlized_bricks", Blocks.STONE_BRICKS),
+            deco("inlaid_runed_sandy_bricks", Blocks.STONE_BRICKS));
 
     /** One banded brick set per metal in banded_metals.json, registered only when the metal's source mod is loaded. */
     public static final List<DecoSet> BANDED = bandedSets();

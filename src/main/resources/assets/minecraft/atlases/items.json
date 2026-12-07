@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:paletted_permutations",
+      "textures": [
+        "railcraft:item/iron_crowbar"
+      ],
+      "palette_key": "arcanelocomotion:palettes/thaumium_crowbar_key",
+      "permutations": {
+        "arcanelocomotion_thaumium": "arcanelocomotion:palettes/thaumium_crowbar"
+      }
+    }
+  ]
+}

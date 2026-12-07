@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": "railcraft:quarried_bricks",
+    "C": "minecraft:nether_wart"
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "result": {
+    "id": "arcanelocomotion:red_nether_stone_bricks",
+    "count": 8
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": "arcanelocomotion:runed_jaded_bricks",
+    "C": "minecraft:lime_dye"
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "result": {
+    "id": "arcanelocomotion:inlaid_runed_jaded_bricks",
+    "count": 8
+  }
+}

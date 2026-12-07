@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:bloodstained_bricks",
+  "result": {
+    "id": "arcanelocomotion:bloodstained_bricks_wall",
+    "count": 1
+  }
+}

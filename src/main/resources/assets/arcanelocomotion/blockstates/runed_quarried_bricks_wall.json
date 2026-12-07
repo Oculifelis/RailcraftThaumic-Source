@@ -13,6 +13,30 @@
         },
         {
           "model": "arcanelocomotion:block/runed_quarried_bricks_wall_post_v3"
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_post_v4"
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_post_v5"
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_post_v6"
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_post_v7"
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_post_v8"
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_post_v9"
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_post_v10"
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_post_v11"
         }
       ],
       "when": {
@@ -35,6 +59,38 @@
         },
         {
           "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v3",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v4",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v5",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v6",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v7",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v8",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v9",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v10",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v11",
           "uvlock": true
         }
       ],
@@ -61,6 +117,46 @@
         },
         {
           "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v3",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v4",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v5",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v6",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v7",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v8",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v9",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v10",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v11",
           "uvlock": true,
           "y": 90
         }
@@ -90,6 +186,46 @@
           "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v3",
           "uvlock": true,
           "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v4",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v5",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v6",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v7",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v8",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v9",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v10",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v11",
+          "uvlock": true,
+          "y": 180
         }
       ],
       "when": {
@@ -117,6 +253,46 @@
           "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v3",
           "uvlock": true,
           "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v4",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v5",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v6",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v7",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v8",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v9",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v10",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_v11",
+          "uvlock": true,
+          "y": 270
         }
       ],
       "when": {
@@ -139,6 +315,38 @@
         },
         {
           "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v3",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v4",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v5",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v6",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v7",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v8",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v9",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v10",
+          "uvlock": true
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v11",
           "uvlock": true
         }
       ],
@@ -165,6 +373,46 @@
         },
         {
           "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v3",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v4",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v5",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v6",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v7",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v8",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v9",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v10",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v11",
           "uvlock": true,
           "y": 90
         }
@@ -194,6 +442,46 @@
           "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v3",
           "uvlock": true,
           "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v4",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v5",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v6",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v7",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v8",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v9",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v10",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v11",
+          "uvlock": true,
+          "y": 180
         }
       ],
       "when": {
@@ -219,6 +507,46 @@
         },
         {
           "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v3",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v4",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v5",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v6",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v7",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v8",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v9",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v10",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "arcanelocomotion:block/runed_quarried_bricks_wall_side_tall_v11",
           "uvlock": true,
           "y": 270
         }

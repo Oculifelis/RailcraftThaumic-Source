@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:runed_infernal_bricks",
+  "result": {
+    "id": "arcanelocomotion:runed_infernal_bricks_stairs",
+    "count": 1
+  }
+}

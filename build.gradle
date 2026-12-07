@@ -14,9 +14,15 @@ java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
 repositories {
     flatDir { dirs 'libs' }
+    maven {
+        url = uri(providers.gradleProperty('fundamentumRepo').getOrElse('H:/AI_MC_Modding/Fundamentum/repo'))
+        content { includeGroup 'com.fundamentum' }
+    }
 }
 
 dependencies {
+    // Fundamentum (required): tooltip detail lines fold behind Shift.
+    implementation "com.fundamentum:fundamentum-neoforge:2.0.0+${minecraft_version}"
     // Local copies of the jars installed in the Simply NeoForged instance (not committed, see libs/README.md).
     implementation files('libs/thaumaturge-26.1.2-NeoForge-1.1.0.jar')
     // JEI is optional: compat/RTJeiPlugin only loads when JEI finds it.
@@ -71,6 +77,7 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             mod_license              : mod_license,
             mod_version              : mod_version,
             thaumaturge_version_range: thaumaturge_version_range,
+            fundamentum_version_range: fundamentum_version_range,
             railcraft_version_range  : railcraft_version_range,
     ]
     inputs.properties replaceProperties

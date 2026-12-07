@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:runed_bleached_bone_bricks",
+  "result": {
+    "id": "arcanelocomotion:runed_bleached_bone_bricks_stairs",
+    "count": 1
+  }
+}

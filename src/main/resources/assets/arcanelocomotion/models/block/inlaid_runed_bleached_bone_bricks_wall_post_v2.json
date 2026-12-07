@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_post",
+  "textures": {
+    "wall": "arcanelocomotion:block/inlaid_runed_bleached_bone_bricks_2"
+  }
+}
