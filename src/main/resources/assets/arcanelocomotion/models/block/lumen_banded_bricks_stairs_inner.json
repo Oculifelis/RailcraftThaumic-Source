@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "arcanelocomotion:block/lumen_banded_bricks",
+    "top": "arcanelocomotion:block/lumen_banded_bricks",
+    "side": "arcanelocomotion:block/lumen_banded_bricks"
+  }
+}

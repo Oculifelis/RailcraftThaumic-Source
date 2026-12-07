@@ -22,6 +22,12 @@ import com.arcanelocomotion.item.ThaumicLocomotiveItem;
 import com.leclowndu93150.thaumaturge.api.aspect.AspectInstance;
 import com.leclowndu93150.thaumaturge.content.equipment.GearWarp;
 import com.leclowndu93150.thaumaturge.content.equipment.TTMaterials;
+import com.google.gson.JsonArray;
+import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParser;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Function;
@@ -56,6 +62,7 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -167,6 +174,9 @@ public final class RTRegistry {
             deco("runed_quarried_bricks", Blocks.STONE_BRICKS),
             deco("thaumium_banded_bricks", Blocks.STONE_BRICKS));
 
+    /** One banded brick set per metal in banded_metals.json, registered only when the metal's source mod is loaded. */
+    public static final List<DecoSet> BANDED = bandedSets();
+
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> TAB = TABS.register("main", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.arcanelocomotion"))
             .icon(() -> new ItemStack(THAUMIUM_CROWBAR.get()))
@@ -188,12 +198,43 @@ public final class RTRegistry {
         return block;
     }
 
+    private static List<DecoSet> bandedSets() {
+        List<DecoSet> sets = new ArrayList<>();
+        try (var in = RTRegistry.class.getResourceAsStream("/banded_metals.json")) {
+            JsonArray rows = JsonParser.parseReader(new InputStreamReader(in, StandardCharsets.UTF_8)).getAsJsonArray();
+            for (JsonElement e : rows) {
+                JsonObject row = e.getAsJsonObject();
+                String id = row.get("id").getAsString();
+                if (id.equals("thaumium")) {
+                    continue;
+                }
+                if (row.has("mod") && !row.get("mod").isJsonNull() && !ModList.get().isLoaded(row.get("mod").getAsString())) {
+                    continue;
+                }
+                if (row.has("also") && !row.getAsJsonArray("also").asList().stream().allMatch(m -> ModList.get().isLoaded(m.getAsString()))) {
+                    continue;
+                }
+                int light = row.has("light") ? row.get("light").getAsInt() : 0;
+                sets.add(deco(id + "_banded_bricks", Blocks.STONE_BRICKS, light));
+            }
+        } catch (java.io.IOException ex) {
+            throw new IllegalStateException("banded_metals.json is missing", ex);
+        }
+        return List.copyOf(sets);
+    }
+
     private static DecoSet deco(String name, Block like) {
-        Supplier<BlockBehaviour.Properties> props = () -> BlockBehaviour.Properties.ofFullCopy(like);
+        return deco(name, like, 0);
+    }
+
+    private static DecoSet deco(String name, Block like, int light) {
+        Supplier<BlockBehaviour.Properties> props = () -> light > 0
+                ? BlockBehaviour.Properties.ofFullCopy(like).lightLevel(s -> light)
+                : BlockBehaviour.Properties.ofFullCopy(like);
         DeferredBlock<Block> base = block(name, Block::new, props);
         DeferredBlock<SlabBlock> slab = block(name + "_slab", SlabBlock::new, props);
         DeferredBlock<StairBlock> stairs = block(name + "_stairs", p -> new StairBlock(base.get().defaultBlockState(), p), props);
-        DeferredBlock<WallBlock> wall = block(name + "_wall", WallBlock::new, () -> BlockBehaviour.Properties.ofFullCopy(like).forceSolidOn());
+        DeferredBlock<WallBlock> wall = block(name + "_wall", WallBlock::new, () -> props.get().forceSolidOn());
         return new DecoSet(name, base, slab, stairs, wall);
     }
 

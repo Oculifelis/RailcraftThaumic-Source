@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "arcanelocomotion:block/metallurgy_midasium_banded_bricks",
+    "top": "arcanelocomotion:block/metallurgy_midasium_banded_bricks",
+    "side": "arcanelocomotion:block/metallurgy_midasium_banded_bricks"
+  }
+}

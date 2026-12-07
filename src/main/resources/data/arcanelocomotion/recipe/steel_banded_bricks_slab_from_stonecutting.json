@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arcanelocomotion:steel_banded_bricks"
+  },
+  "result": {
+    "id": "arcanelocomotion:steel_banded_bricks_slab",
+    "count": 2
+  }
+}

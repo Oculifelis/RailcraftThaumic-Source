@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturgictinkerer"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arcanelocomotion:ichorium_banded_bricks"
+  },
+  "result": {
+    "id": "arcanelocomotion:ichorium_banded_bricks_wall",
+    "count": 1
+  }
+}

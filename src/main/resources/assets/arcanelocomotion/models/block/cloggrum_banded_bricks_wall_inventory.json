@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "arcanelocomotion:block/cloggrum_banded_bricks"
+  }
+}

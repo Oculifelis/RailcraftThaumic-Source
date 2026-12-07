@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "arcanelocomotion:block/sacrificial_banded_bricks",
+    "top": "arcanelocomotion:block/sacrificial_banded_bricks",
+    "side": "arcanelocomotion:block/sacrificial_banded_bricks"
+  }
+}

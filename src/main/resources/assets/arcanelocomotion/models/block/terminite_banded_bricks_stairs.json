@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "arcanelocomotion:block/terminite_banded_bricks",
+    "top": "arcanelocomotion:block/terminite_banded_bricks",
+    "side": "arcanelocomotion:block/terminite_banded_bricks"
+  }
+}

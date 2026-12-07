@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "arcanelocomotion:block/metallurgy_alduorite_banded_bricks_slab"
+    },
+    "type=top": {
+      "model": "arcanelocomotion:block/metallurgy_alduorite_banded_bricks_slab_top"
+    },
+    "type=double": {
+      "model": "arcanelocomotion:block/metallurgy_alduorite_banded_bricks"
+    }
+  }
+}

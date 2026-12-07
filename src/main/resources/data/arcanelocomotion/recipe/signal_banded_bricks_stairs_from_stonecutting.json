@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "fieldframe"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arcanelocomotion:signal_banded_bricks"
+  },
+  "result": {
+    "id": "arcanelocomotion:signal_banded_bricks_stairs",
+    "count": 1
+  }
+}

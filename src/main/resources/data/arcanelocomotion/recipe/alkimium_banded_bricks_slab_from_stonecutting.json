@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "primalartifice"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arcanelocomotion:alkimium_banded_bricks"
+  },
+  "result": {
+    "id": "arcanelocomotion:alkimium_banded_bricks_slab",
+    "count": 2
+  }
+}

@@ -1,0 +1,547 @@
+[
+ {
+  "id": "thaumium",
+  "name": "Thaumium",
+  "mod": null,
+  "ingot": "thaumaturge:ingot_thaumium"
+ },
+ {
+  "id": "void",
+  "name": "Void",
+  "mod": null,
+  "ingot": "thaumaturge:ingot_void"
+ },
+ {
+  "id": "alchemical_bronze",
+  "name": "Alchemical Bronze",
+  "mod": null,
+  "ingot": "thaumaturge:ingot_brass"
+ },
+ {
+  "id": "iron",
+  "name": "Iron",
+  "mod": null,
+  "ingot": "minecraft:iron_ingot"
+ },
+ {
+  "id": "gold",
+  "name": "Gold",
+  "mod": null,
+  "ingot": "minecraft:gold_ingot"
+ },
+ {
+  "id": "copper",
+  "name": "Copper",
+  "mod": null,
+  "ingot": "minecraft:copper_ingot"
+ },
+ {
+  "id": "netherite",
+  "name": "Netherite",
+  "mod": null,
+  "ingot": "minecraft:netherite_ingot"
+ },
+ {
+  "id": "brass",
+  "name": "Brass",
+  "mod": null,
+  "ingot": "railcraft:brass_ingot",
+  "tint": "metallurgy_brass"
+ },
+ {
+  "id": "bronze",
+  "name": "Bronze",
+  "mod": null,
+  "ingot": "railcraft:bronze_ingot",
+  "tint": "metallurgy_bronze"
+ },
+ {
+  "id": "invar",
+  "name": "Invar",
+  "mod": null,
+  "ingot": "railcraft:invar_ingot"
+ },
+ {
+  "id": "lead",
+  "name": "Lead",
+  "mod": null,
+  "ingot": "railcraft:lead_ingot"
+ },
+ {
+  "id": "nickel",
+  "name": "Nickel",
+  "mod": null,
+  "ingot": "railcraft:nickel_ingot"
+ },
+ {
+  "id": "silver",
+  "name": "Silver",
+  "mod": null,
+  "ingot": "railcraft:silver_ingot",
+  "tint": "metallurgy_silver"
+ },
+ {
+  "id": "steel",
+  "name": "Steel",
+  "mod": null,
+  "ingot": "railcraft:steel_ingot",
+  "tint": "metallurgy_steel"
+ },
+ {
+  "id": "tin",
+  "name": "Tin",
+  "mod": null,
+  "ingot": "railcraft:tin_ingot",
+  "tint": "metallurgy_tin"
+ },
+ {
+  "id": "zinc",
+  "name": "Zinc",
+  "mod": null,
+  "ingot": "railcraft:zinc_ingot",
+  "tint": "metallurgy_zinc"
+ },
+ {
+  "id": "thauminite",
+  "name": "Thauminite",
+  "mod": "thaumaturgicbases",
+  "ingot": "thaumaturgicbases:thauminite_ingot"
+ },
+ {
+  "id": "ichorium",
+  "name": "Ichorium",
+  "mod": "thaumaturgictinkerer",
+  "ingot": "thaumaturgictinkerer:ichorium_ingot"
+ },
+ {
+  "id": "sacrificial",
+  "name": "Sacrificial",
+  "mod": "praxismechanica",
+  "ingot": "praxismechanica:sacrificial_ingot",
+  "also": [
+   "neovitae"
+  ]
+ },
+ {
+  "id": "ender",
+  "name": "Ender",
+  "mod": "fieldframe",
+  "ingot": "fieldframe:ender_alloy_ingot"
+ },
+ {
+  "id": "signal",
+  "name": "Signal",
+  "mod": "fieldframe",
+  "ingot": "fieldframe:signal_alloy_ingot"
+ },
+ {
+  "id": "lumen",
+  "name": "Lumen",
+  "mod": "fieldframe",
+  "ingot": "fieldframe:lumen_alloy_ingot",
+  "light": 10
+ },
+ {
+  "id": "cloggrum",
+  "name": "Cloggrum",
+  "mod": "undergarden",
+  "ingot": "undergarden:cloggrum_ingot"
+ },
+ {
+  "id": "forgotten",
+  "name": "Forgotten",
+  "mod": "undergarden",
+  "ingot": "undergarden:forgotten_ingot"
+ },
+ {
+  "id": "froststeel",
+  "name": "Froststeel",
+  "mod": "undergarden",
+  "ingot": "undergarden:froststeel_ingot"
+ },
+ {
+  "id": "ironwood",
+  "name": "Ironwood",
+  "mod": "twilightforest",
+  "ingot": "twilightforest:ironwood_ingot"
+ },
+ {
+  "id": "knightmetal",
+  "name": "Knightmetal",
+  "mod": "twilightforest",
+  "ingot": "twilightforest:knightmetal_ingot"
+ },
+ {
+  "id": "steeleaf",
+  "name": "Steeleaf",
+  "mod": "twilightforest",
+  "ingot": "twilightforest:steeleaf_ingot"
+ },
+ {
+  "id": "honeycomb",
+  "name": "Honeycomb",
+  "mod": "careerbees",
+  "ingot": "careerbees:honeycomb_ingot"
+ },
+ {
+  "id": "alkimium",
+  "name": "Alkimium",
+  "mod": "primalartifice",
+  "ingot": "primalartifice:alkimium_ingot"
+ },
+ {
+  "id": "bismuth",
+  "name": "Bismuth",
+  "mod": "primalartifice",
+  "ingot": "primalartifice:bismuth_ingot"
+ },
+ {
+  "id": "aeternium",
+  "name": "Aeternium",
+  "mod": "betterend",
+  "ingot": "betterend:aeternium_ingot"
+ },
+ {
+  "id": "terminite",
+  "name": "Terminite",
+  "mod": "betterend",
+  "ingot": "betterend:terminite_ingot"
+ },
+ {
+  "id": "thallasium",
+  "name": "Thallasium",
+  "mod": "betterend",
+  "ingot": "betterend:thallasium_ingot"
+ },
+ {
+  "id": "iesnium",
+  "name": "Iesnium",
+  "mod": "occultism",
+  "ingot": "occultism:iesnium_ingot"
+ },
+ {
+  "id": "dragonsteel_fire",
+  "name": "Fire Dragonsteel",
+  "mod": "iceandfire",
+  "ingot": "iceandfire:dragonsteel_fire_ingot"
+ },
+ {
+  "id": "dragonsteel_ice",
+  "name": "Ice Dragonsteel",
+  "mod": "iceandfire",
+  "ingot": "iceandfire:dragonsteel_ice_ingot"
+ },
+ {
+  "id": "dragonsteel_lightning",
+  "name": "Lightning Dragonsteel",
+  "mod": "iceandfire",
+  "ingot": "iceandfire:dragonsteel_lightning_ingot"
+ },
+ {
+  "id": "ghost",
+  "name": "Ghost Dragonbone",
+  "mod": "iceandfire",
+  "ingot": "iceandfire:ghost_ingot"
+ },
+ {
+  "id": "demonite",
+  "name": "Demonite",
+  "mod": "neovitae",
+  "ingot": "neovitae:demonite_trim_ingot"
+ },
+ {
+  "id": "metallurgy_adamantine",
+  "name": "Adamantine",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:adamantine_ingot"
+ },
+ {
+  "id": "metallurgy_alduorite",
+  "name": "Alduorite",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:alduorite_ingot"
+ },
+ {
+  "id": "metallurgy_amordrine",
+  "name": "Amordrine",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:amordrine_ingot"
+ },
+ {
+  "id": "metallurgy_angmallen",
+  "name": "Angmallen",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:angmallen_ingot"
+ },
+ {
+  "id": "metallurgy_astral_silver",
+  "name": "Astral Silver",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:astral_silver_ingot"
+ },
+ {
+  "id": "metallurgy_atlarus",
+  "name": "Atlarus",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:atlarus_ingot"
+ },
+ {
+  "id": "metallurgy_black_steel",
+  "name": "Black Steel",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:black_steel_ingot"
+ },
+ {
+  "id": "metallurgy_brass",
+  "name": "Metallurgy Brass",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:brass_ingot"
+ },
+ {
+  "id": "metallurgy_bronze",
+  "name": "Metallurgy Bronze",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:bronze_ingot"
+ },
+ {
+  "id": "metallurgy_carmot",
+  "name": "Carmot",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:carmot_ingot"
+ },
+ {
+  "id": "metallurgy_celenegil",
+  "name": "Celenegil",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:celenegil_ingot"
+ },
+ {
+  "id": "metallurgy_ceruclase",
+  "name": "Ceruclase",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:ceruclase_ingot"
+ },
+ {
+  "id": "metallurgy_copper",
+  "name": "Metallurgy Copper",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:copper_ingot"
+ },
+ {
+  "id": "metallurgy_damascus_steel",
+  "name": "Damascus Steel",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:damascus_steel_ingot"
+ },
+ {
+  "id": "metallurgy_deep_iron",
+  "name": "Deep Iron",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:deep_iron_ingot"
+ },
+ {
+  "id": "metallurgy_desichalkos",
+  "name": "Desichalkos",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:desichalkos_ingot"
+ },
+ {
+  "id": "metallurgy_electrum",
+  "name": "Electrum",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:electrum_ingot"
+ },
+ {
+  "id": "metallurgy_etherium",
+  "name": "Etherium",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:etherium_ingot"
+ },
+ {
+  "id": "metallurgy_eximite",
+  "name": "Eximite",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:eximite_ingot"
+ },
+ {
+  "id": "metallurgy_haderoth",
+  "name": "Haderoth",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:haderoth_ingot"
+ },
+ {
+  "id": "metallurgy_hepatizon",
+  "name": "Hepatizon",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:hepatizon_ingot"
+ },
+ {
+  "id": "metallurgy_ignatius",
+  "name": "Ignatius",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:ignatius_ingot"
+ },
+ {
+  "id": "metallurgy_infuscolium",
+  "name": "Infuscolium",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:infuscolium_ingot"
+ },
+ {
+  "id": "metallurgy_inolashite",
+  "name": "Inolashite",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:inolashite_ingot"
+ },
+ {
+  "id": "metallurgy_kalendrite",
+  "name": "Kalendrite",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:kalendrite_ingot"
+ },
+ {
+  "id": "metallurgy_krik",
+  "name": "Krik",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:krik_ingot"
+ },
+ {
+  "id": "metallurgy_lemurite",
+  "name": "Lemurite",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:lemurite_ingot"
+ },
+ {
+  "id": "metallurgy_lutetium",
+  "name": "Lutetium",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:lutetium_ingot"
+ },
+ {
+  "id": "metallurgy_manganese",
+  "name": "Manganese",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:manganese_ingot"
+ },
+ {
+  "id": "metallurgy_meutoite",
+  "name": "Meutoite",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:meutoite_ingot"
+ },
+ {
+  "id": "metallurgy_midasium",
+  "name": "Midasium",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:midasium_ingot"
+ },
+ {
+  "id": "metallurgy_mithril",
+  "name": "Mithril",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:mithril_ingot"
+ },
+ {
+  "id": "metallurgy_orichalcum",
+  "name": "Orichalcum",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:orichalcum_ingot"
+ },
+ {
+  "id": "metallurgy_osmium",
+  "name": "Osmium",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:osmium_ingot"
+ },
+ {
+  "id": "metallurgy_oureclase",
+  "name": "Oureclase",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:oureclase_ingot"
+ },
+ {
+  "id": "metallurgy_platinum",
+  "name": "Platinum",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:platinum_ingot"
+ },
+ {
+  "id": "metallurgy_prometheum",
+  "name": "Prometheum",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:prometheum_ingot"
+ },
+ {
+  "id": "metallurgy_quicksilver",
+  "name": "Quicksilver",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:quicksilver_ingot"
+ },
+ {
+  "id": "metallurgy_rubracium",
+  "name": "Rubracium",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:rubracium_ingot"
+ },
+ {
+  "id": "metallurgy_sanguinite",
+  "name": "Sanguinite",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:sanguinite_ingot"
+ },
+ {
+  "id": "metallurgy_shadow_iron",
+  "name": "Shadow Iron",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:shadow_iron_ingot"
+ },
+ {
+  "id": "metallurgy_shadow_steel",
+  "name": "Shadow Steel",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:shadow_steel_ingot"
+ },
+ {
+  "id": "metallurgy_silver",
+  "name": "Metallurgy Silver",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:silver_ingot"
+ },
+ {
+  "id": "metallurgy_steel",
+  "name": "Metallurgy Steel",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:steel_ingot"
+ },
+ {
+  "id": "metallurgy_tin",
+  "name": "Metallurgy Tin",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:tin_ingot"
+ },
+ {
+  "id": "metallurgy_vulcanite",
+  "name": "Vulcanite",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:vulcanite_ingot"
+ },
+ {
+  "id": "metallurgy_vyroxeres",
+  "name": "Vyroxeres",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:vyroxeres_ingot"
+ },
+ {
+  "id": "metallurgy_zinc",
+  "name": "Metallurgy Zinc",
+  "mod": "metallurgy",
+  "ingot": "metallurgy:zinc_ingot"
+ },
+ {
+  "id": "fiery",
+  "name": "Fiery",
+  "mod": "twilightforest",
+  "ingot": "twilightforest:fiery_ingot",
+  "light": 8
+ }
+]

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_side",
+  "textures": {
+    "wall": "arcanelocomotion:block/netherite_banded_bricks"
+  }
+}

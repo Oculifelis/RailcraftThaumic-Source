@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_post",
+  "textures": {
+    "wall": "arcanelocomotion:block/metallurgy_platinum_banded_bricks"
+  }
+}
