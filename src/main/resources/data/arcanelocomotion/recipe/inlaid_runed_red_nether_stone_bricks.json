@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": {
+      "item": "arcanelocomotion:runed_red_nether_stone_bricks"
+    },
+    "C": {
+      "item": "minecraft:yellow_dye"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "result": {
+    "id": "arcanelocomotion:inlaid_runed_red_nether_stone_bricks",
+    "count": 8
+  }
+}

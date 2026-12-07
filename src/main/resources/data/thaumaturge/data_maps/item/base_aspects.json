@@ -1458,6 +1458,1934 @@
         "amount": 2
       }
     ],
+    "arcanelocomotion:arcane_steel_tread_plating": [
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 6
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:arcane_steel_tread_plating_slab": [
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:arcane_steel_tread_plating_stairs": [
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 5
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:arcane_steel_tread_plating_wall": [
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 6
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:void_steel_tread_plating": [
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 6
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:vacuos",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:void_steel_tread_plating_slab": [
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:vacuos",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:void_steel_tread_plating_stairs": [
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 5
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:vacuos",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:void_steel_tread_plating_wall": [
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 6
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:vacuos",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:bleached_bone_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:mortuus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:bleached_bone_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:mortuus",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:bleached_bone_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:mortuus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:bleached_bone_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:mortuus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:bloodstained_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:bloodstained_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:bloodstained_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:bloodstained_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:frostbound_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:gelum",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:frostbound_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:gelum",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:frostbound_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:gelum",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:frostbound_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:gelum",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:infernal_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:spiritus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:infernal_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:spiritus",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:infernal_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:spiritus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:infernal_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:spiritus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:jaded_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:herba",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:jaded_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:herba",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:jaded_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:herba",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:jaded_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:herba",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:nether_stone_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:nether_stone_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:nether_stone_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:nether_stone_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:red_nether_stone_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alkimia",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:red_nether_stone_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:alkimia",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:red_nether_stone_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alkimia",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:red_nether_stone_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alkimia",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:pearlized_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:pearlized_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:pearlized_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:pearlized_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:sandy_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:perditio",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:sandy_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:perditio",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:sandy_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:perditio",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:sandy_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:perditio",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_bleached_bone_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:mortuus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_bleached_bone_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:mortuus",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:runed_bleached_bone_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:mortuus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_bleached_bone_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:mortuus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_bloodstained_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_bloodstained_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:runed_bloodstained_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_bloodstained_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_frostbound_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:gelum",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_frostbound_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:gelum",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:runed_frostbound_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:gelum",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_frostbound_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:gelum",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_infernal_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:spiritus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_infernal_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:spiritus",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:runed_infernal_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:spiritus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_infernal_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:spiritus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_jaded_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:herba",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_jaded_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:herba",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:runed_jaded_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:herba",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_jaded_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:herba",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_nether_stone_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_nether_stone_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:runed_nether_stone_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_nether_stone_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_red_nether_stone_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alkimia",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_red_nether_stone_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:alkimia",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:runed_red_nether_stone_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alkimia",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_red_nether_stone_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alkimia",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_pearlized_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_pearlized_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:runed_pearlized_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_pearlized_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_sandy_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:perditio",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_sandy_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:perditio",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:runed_sandy_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:perditio",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:runed_sandy_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:perditio",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_bleached_bone_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:mortuus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_bleached_bone_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:mortuus",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_bleached_bone_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:mortuus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_bleached_bone_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:mortuus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_bloodstained_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_bloodstained_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_bloodstained_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_bloodstained_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_frostbound_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:gelum",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_frostbound_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:gelum",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_frostbound_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:gelum",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_frostbound_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:gelum",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_infernal_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:spiritus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_infernal_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:spiritus",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_infernal_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:spiritus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_infernal_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:spiritus",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_jaded_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:herba",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_jaded_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:herba",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_jaded_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:herba",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_jaded_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:herba",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_nether_stone_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_nether_stone_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_nether_stone_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_nether_stone_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_red_nether_stone_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:alkimia",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_red_nether_stone_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alkimia",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_red_nether_stone_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:alkimia",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_red_nether_stone_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:alkimia",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_pearlized_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_pearlized_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_pearlized_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_pearlized_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_sandy_bricks": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:perditio",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_sandy_bricks_slab": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:perditio",
+        "amount": 1
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_sandy_bricks_stairs": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:perditio",
+        "amount": 2
+      }
+    ],
+    "arcanelocomotion:inlaid_runed_sandy_bricks_wall": [
+      {
+        "aspect": "thaumaturge:terra",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 3
+      },
+      {
+        "aspect": "thaumaturge:perditio",
+        "amount": 2
+      }
+    ],
     "arcanelocomotion:thaumium_banded_bricks": [
       {
         "aspect": "thaumaturge:terra",

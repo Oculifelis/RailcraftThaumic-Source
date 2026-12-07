@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arcanelocomotion:nether_stone_bricks"
+  },
+  "result": {
+    "id": "arcanelocomotion:nether_stone_bricks_slab",
+    "count": 2
+  }
+}

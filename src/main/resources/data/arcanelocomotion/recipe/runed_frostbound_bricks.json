@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": {
+      "item": "arcanelocomotion:frostbound_bricks"
+    },
+    "C": {
+      "item": "thaumaturge:salis_mundus"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "result": {
+    "id": "arcanelocomotion:runed_frostbound_bricks",
+    "count": 8
+  }
+}

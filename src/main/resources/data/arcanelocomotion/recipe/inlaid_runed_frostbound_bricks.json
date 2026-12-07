@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": {
+      "item": "arcanelocomotion:runed_frostbound_bricks"
+    },
+    "C": {
+      "item": "minecraft:light_blue_dye"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "result": {
+    "id": "arcanelocomotion:inlaid_runed_frostbound_bricks",
+    "count": 8
+  }
+}

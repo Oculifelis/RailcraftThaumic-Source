@@ -20,6 +20,46 @@
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v3",
         "uvlock": true,
         "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11",
+        "uvlock": true,
+        "y": 270
       }
     ],
     "facing=east,half=bottom,shape=inner_right": [
@@ -34,6 +74,30 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v3"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11"
       }
     ],
     "facing=east,half=bottom,shape=outer_left": [
@@ -56,6 +120,46 @@
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v3",
         "uvlock": true,
         "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11",
+        "uvlock": true,
+        "y": 270
       }
     ],
     "facing=east,half=bottom,shape=outer_right": [
@@ -70,6 +174,30 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v3"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11"
       }
     ],
     "facing=east,half=bottom,shape=straight": [
@@ -84,6 +212,30 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v3"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v4"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v5"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v6"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v7"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v8"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v9"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v10"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v11"
       }
     ],
     "facing=east,half=top,shape=inner_left": [
@@ -104,6 +256,46 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v3",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11",
         "uvlock": true,
         "x": 180
       }
@@ -132,6 +324,54 @@
         "uvlock": true,
         "x": 180,
         "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
       }
     ],
     "facing=east,half=top,shape=outer_left": [
@@ -152,6 +392,46 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v3",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11",
         "uvlock": true,
         "x": 180
       }
@@ -180,6 +460,54 @@
         "uvlock": true,
         "x": 180,
         "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
       }
     ],
     "facing=east,half=top,shape=straight": [
@@ -200,6 +528,46 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v3",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v4",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v5",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v6",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v7",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v8",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v9",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v10",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v11",
         "uvlock": true,
         "x": 180
       }
@@ -224,6 +592,46 @@
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v3",
         "uvlock": true,
         "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11",
+        "uvlock": true,
+        "y": 180
       }
     ],
     "facing=north,half=bottom,shape=inner_right": [
@@ -244,6 +652,46 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v3",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11",
         "uvlock": true,
         "y": 270
       }
@@ -268,6 +716,46 @@
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v3",
         "uvlock": true,
         "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11",
+        "uvlock": true,
+        "y": 180
       }
     ],
     "facing=north,half=bottom,shape=outer_right": [
@@ -290,6 +778,46 @@
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v3",
         "uvlock": true,
         "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11",
+        "uvlock": true,
+        "y": 270
       }
     ],
     "facing=north,half=bottom,shape=straight": [
@@ -310,6 +838,46 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v3",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v4",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v5",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v6",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v7",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v8",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v9",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v10",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v11",
         "uvlock": true,
         "y": 270
       }
@@ -338,6 +906,54 @@
         "uvlock": true,
         "x": 180,
         "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
       }
     ],
     "facing=north,half=top,shape=inner_right": [
@@ -358,6 +974,46 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v3",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11",
         "uvlock": true,
         "x": 180
       }
@@ -386,6 +1042,54 @@
         "uvlock": true,
         "x": 180,
         "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
       }
     ],
     "facing=north,half=top,shape=outer_right": [
@@ -406,6 +1110,46 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v3",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11",
         "uvlock": true,
         "x": 180
       }
@@ -434,6 +1178,54 @@
         "uvlock": true,
         "x": 180,
         "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v11",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
       }
     ],
     "facing=south,half=bottom,shape=inner_left": [
@@ -448,6 +1240,30 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v3"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11"
       }
     ],
     "facing=south,half=bottom,shape=inner_right": [
@@ -470,6 +1286,46 @@
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v3",
         "uvlock": true,
         "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11",
+        "uvlock": true,
+        "y": 90
       }
     ],
     "facing=south,half=bottom,shape=outer_left": [
@@ -484,6 +1340,30 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v3"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10"
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11"
       }
     ],
     "facing=south,half=bottom,shape=outer_right": [
@@ -506,6 +1386,46 @@
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v3",
         "uvlock": true,
         "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11",
+        "uvlock": true,
+        "y": 90
       }
     ],
     "facing=south,half=bottom,shape=straight": [
@@ -526,6 +1446,46 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v3",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v4",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v5",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v6",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v7",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v8",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v9",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v10",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v11",
         "uvlock": true,
         "y": 90
       }
@@ -551,6 +1511,54 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v3",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11",
         "uvlock": true,
         "x": 180,
         "y": 90
@@ -580,6 +1588,54 @@
         "uvlock": true,
         "x": 180,
         "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
       }
     ],
     "facing=south,half=top,shape=outer_left": [
@@ -603,6 +1659,54 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v3",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11",
         "uvlock": true,
         "x": 180,
         "y": 90
@@ -632,6 +1736,54 @@
         "uvlock": true,
         "x": 180,
         "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
       }
     ],
     "facing=south,half=top,shape=straight": [
@@ -658,6 +1810,54 @@
         "uvlock": true,
         "x": 180,
         "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v11",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
       }
     ],
     "facing=west,half=bottom,shape=inner_left": [
@@ -678,6 +1878,46 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v3",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11",
         "uvlock": true,
         "y": 90
       }
@@ -702,6 +1942,46 @@
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v3",
         "uvlock": true,
         "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11",
+        "uvlock": true,
+        "y": 180
       }
     ],
     "facing=west,half=bottom,shape=outer_left": [
@@ -722,6 +2002,46 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v3",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11",
         "uvlock": true,
         "y": 90
       }
@@ -746,6 +2066,46 @@
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v3",
         "uvlock": true,
         "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11",
+        "uvlock": true,
+        "y": 180
       }
     ],
     "facing=west,half=bottom,shape=straight": [
@@ -766,6 +2126,46 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v3",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v4",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v5",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v6",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v7",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v8",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v9",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v10",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v11",
         "uvlock": true,
         "y": 180
       }
@@ -791,6 +2191,54 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v3",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11",
         "uvlock": true,
         "x": 180,
         "y": 180
@@ -820,6 +2268,54 @@
         "uvlock": true,
         "x": 180,
         "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_inner_v11",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
       }
     ],
     "facing=west,half=top,shape=outer_left": [
@@ -843,6 +2339,54 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v3",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11",
         "uvlock": true,
         "x": 180,
         "y": 180
@@ -872,6 +2416,54 @@
         "uvlock": true,
         "x": 180,
         "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_outer_v11",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
       }
     ],
     "facing=west,half=top,shape=straight": [
@@ -895,6 +2487,54 @@
       },
       {
         "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v3",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v4",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v5",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v6",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v7",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v8",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v9",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v10",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "arcanelocomotion:block/runed_quarried_bricks_stairs_v11",
         "uvlock": true,
         "x": 180,
         "y": 180

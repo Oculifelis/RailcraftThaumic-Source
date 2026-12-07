@@ -320,7 +320,7 @@ public final class RTGameTests {
     public static void lootTables(GameTestHelper h) {
         long recipes = h.getLevel().getRecipeManager().getRecipeIds()
                 .filter(id -> id.getNamespace().equals(ArcaneLocomotion.MODID)).count();
-        h.assertValueEqual(recipes, 54L + 7L * RTRegistry.BANDED.size(), "all crafting, stonecutting and arcane recipes load");
+        h.assertValueEqual(recipes, 54L + 18L + 7L * 27 + 7L * RTRegistry.BANDED.size(), "all crafting, stonecutting and arcane recipes load");
         var tables = h.getLevel().getServer().reloadableRegistries();
         for (var holder : RTRegistry.BLOCKS.getEntries()) {
             Block block = holder.get();

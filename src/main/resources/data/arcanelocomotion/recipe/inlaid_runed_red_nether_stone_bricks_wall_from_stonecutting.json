@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arcanelocomotion:inlaid_runed_red_nether_stone_bricks"
+  },
+  "result": {
+    "id": "arcanelocomotion:inlaid_runed_red_nether_stone_bricks_wall",
+    "count": 1
+  }
+}
