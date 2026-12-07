@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "arcanelocomotion:block/metallurgy_damascus_steel_banded_bricks"
+  }
+}

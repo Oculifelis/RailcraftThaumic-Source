@@ -24,6 +24,1414 @@
     "arcanelocomotion:thaumium_banded_bricks",
     "arcanelocomotion:thaumium_banded_bricks_slab",
     "arcanelocomotion:thaumium_banded_bricks_stairs",
-    "arcanelocomotion:thaumium_banded_bricks_wall"
+    "arcanelocomotion:thaumium_banded_bricks_wall",
+    {
+      "id": "arcanelocomotion:void_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:void_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:void_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:void_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:alchemical_bronze_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:alchemical_bronze_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:alchemical_bronze_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:alchemical_bronze_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:iron_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:iron_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:iron_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:iron_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:gold_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:gold_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:gold_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:gold_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:copper_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:copper_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:copper_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:copper_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:netherite_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:netherite_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:netherite_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:netherite_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:brass_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:brass_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:brass_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:brass_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:bronze_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:bronze_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:bronze_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:bronze_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:invar_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:invar_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:invar_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:invar_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:lead_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:lead_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:lead_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:lead_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:nickel_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:nickel_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:nickel_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:nickel_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:silver_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:silver_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:silver_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:silver_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:steel_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:steel_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:steel_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:steel_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:tin_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:tin_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:tin_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:tin_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:zinc_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:zinc_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:zinc_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:zinc_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:thauminite_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:thauminite_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:thauminite_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:thauminite_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ichorium_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ichorium_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ichorium_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ichorium_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:sacrificial_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:sacrificial_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:sacrificial_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:sacrificial_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ender_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ender_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ender_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ender_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:signal_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:signal_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:signal_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:signal_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:lumen_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:lumen_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:lumen_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:lumen_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:cloggrum_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:cloggrum_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:cloggrum_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:cloggrum_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:forgotten_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:forgotten_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:forgotten_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:forgotten_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:froststeel_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:froststeel_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:froststeel_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:froststeel_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ironwood_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ironwood_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ironwood_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ironwood_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:knightmetal_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:knightmetal_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:knightmetal_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:knightmetal_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:steeleaf_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:steeleaf_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:steeleaf_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:steeleaf_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:honeycomb_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:honeycomb_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:honeycomb_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:honeycomb_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:alkimium_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:alkimium_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:alkimium_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:alkimium_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:bismuth_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:bismuth_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:bismuth_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:bismuth_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:aeternium_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:aeternium_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:aeternium_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:aeternium_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:terminite_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:terminite_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:terminite_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:terminite_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:thallasium_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:thallasium_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:thallasium_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:thallasium_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:iesnium_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:iesnium_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:iesnium_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:iesnium_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:dragonsteel_fire_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:dragonsteel_fire_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:dragonsteel_fire_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:dragonsteel_fire_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:dragonsteel_ice_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:dragonsteel_ice_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:dragonsteel_ice_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:dragonsteel_ice_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:dragonsteel_lightning_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:dragonsteel_lightning_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:dragonsteel_lightning_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:dragonsteel_lightning_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ghost_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ghost_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ghost_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:ghost_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:demonite_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:demonite_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:demonite_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:demonite_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_adamantine_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_adamantine_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_adamantine_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_adamantine_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_alduorite_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_alduorite_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_alduorite_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_alduorite_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_amordrine_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_amordrine_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_amordrine_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_amordrine_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_angmallen_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_angmallen_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_angmallen_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_angmallen_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_astral_silver_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_astral_silver_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_astral_silver_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_astral_silver_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_atlarus_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_atlarus_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_atlarus_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_atlarus_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_black_steel_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_black_steel_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_black_steel_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_black_steel_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_brass_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_brass_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_brass_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_brass_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_bronze_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_bronze_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_bronze_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_bronze_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_carmot_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_carmot_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_carmot_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_carmot_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_celenegil_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_celenegil_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_celenegil_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_celenegil_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_ceruclase_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_ceruclase_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_ceruclase_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_ceruclase_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_copper_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_copper_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_copper_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_copper_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_damascus_steel_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_damascus_steel_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_damascus_steel_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_damascus_steel_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_deep_iron_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_deep_iron_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_deep_iron_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_deep_iron_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_desichalkos_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_desichalkos_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_desichalkos_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_desichalkos_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_electrum_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_electrum_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_electrum_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_electrum_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_etherium_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_etherium_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_etherium_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_etherium_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_eximite_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_eximite_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_eximite_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_eximite_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_haderoth_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_haderoth_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_haderoth_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_haderoth_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_hepatizon_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_hepatizon_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_hepatizon_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_hepatizon_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_ignatius_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_ignatius_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_ignatius_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_ignatius_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_infuscolium_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_infuscolium_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_infuscolium_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_infuscolium_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_inolashite_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_inolashite_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_inolashite_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_inolashite_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_kalendrite_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_kalendrite_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_kalendrite_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_kalendrite_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_krik_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_krik_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_krik_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_krik_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_lemurite_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_lemurite_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_lemurite_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_lemurite_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_lutetium_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_lutetium_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_lutetium_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_lutetium_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_manganese_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_manganese_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_manganese_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_manganese_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_meutoite_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_meutoite_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_meutoite_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_meutoite_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_midasium_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_midasium_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_midasium_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_midasium_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_mithril_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_mithril_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_mithril_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_mithril_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_orichalcum_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_orichalcum_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_orichalcum_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_orichalcum_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_osmium_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_osmium_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_osmium_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_osmium_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_oureclase_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_oureclase_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_oureclase_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_oureclase_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_platinum_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_platinum_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_platinum_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_platinum_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_prometheum_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_prometheum_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_prometheum_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_prometheum_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_quicksilver_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_quicksilver_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_quicksilver_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_quicksilver_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_rubracium_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_rubracium_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_rubracium_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_rubracium_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_sanguinite_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_sanguinite_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_sanguinite_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_sanguinite_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_shadow_iron_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_shadow_iron_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_shadow_iron_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_shadow_iron_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_shadow_steel_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_shadow_steel_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_shadow_steel_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_shadow_steel_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_silver_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_silver_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_silver_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_silver_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_steel_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_steel_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_steel_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_steel_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_tin_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_tin_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_tin_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_tin_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_vulcanite_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_vulcanite_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_vulcanite_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_vulcanite_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_vyroxeres_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_vyroxeres_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_vyroxeres_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_vyroxeres_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_zinc_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_zinc_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_zinc_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_zinc_banded_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:fiery_banded_bricks",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:fiery_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:fiery_banded_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:fiery_banded_bricks_wall",
+      "required": false
+    }
   ]
 }

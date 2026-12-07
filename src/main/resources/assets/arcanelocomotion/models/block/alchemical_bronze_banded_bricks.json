@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "arcanelocomotion:block/alchemical_bronze_banded_bricks"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "primalartifice"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:bismuth_banded_bricks",
+  "result": {
+    "id": "arcanelocomotion:bismuth_banded_bricks_wall",
+    "count": 1
+  }
+}

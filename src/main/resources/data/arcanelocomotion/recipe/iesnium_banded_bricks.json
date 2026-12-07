@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "occultism"
+    }
+  ],
+  "type": "railcraft:rolling",
+  "key": {
+    "S": "minecraft:stone_bricks",
+    "C": "occultism:iesnium_ingot"
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "result": {
+    "id": "arcanelocomotion:iesnium_banded_bricks",
+    "count": 8
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:knightmetal_banded_bricks",
+  "result": {
+    "id": "arcanelocomotion:knightmetal_banded_bricks_slab",
+    "count": 2
+  }
+}

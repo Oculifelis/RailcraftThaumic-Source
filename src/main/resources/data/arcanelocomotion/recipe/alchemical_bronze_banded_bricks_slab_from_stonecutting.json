@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:alchemical_bronze_banded_bricks",
+  "result": {
+    "id": "arcanelocomotion:alchemical_bronze_banded_bricks_slab",
+    "count": 2
+  }
+}

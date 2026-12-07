@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "arcanelocomotion:block/signal_banded_bricks",
+    "top": "arcanelocomotion:block/signal_banded_bricks",
+    "side": "arcanelocomotion:block/signal_banded_bricks"
+  }
+}

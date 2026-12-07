@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "arcanelocomotion:block/metallurgy_osmium_banded_bricks"
+  }
+}

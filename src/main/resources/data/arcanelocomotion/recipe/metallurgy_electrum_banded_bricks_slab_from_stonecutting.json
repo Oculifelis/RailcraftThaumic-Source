@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:metallurgy_electrum_banded_bricks",
+  "result": {
+    "id": "arcanelocomotion:metallurgy_electrum_banded_bricks_slab",
+    "count": 2
+  }
+}

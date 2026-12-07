@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "betterend"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:aeternium_banded_bricks",
+  "result": {
+    "id": "arcanelocomotion:aeternium_banded_bricks_stairs",
+    "count": 1
+  }
+}

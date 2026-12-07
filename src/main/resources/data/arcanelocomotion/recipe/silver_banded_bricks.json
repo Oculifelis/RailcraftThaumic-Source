@@ -1,0 +1,16 @@
+{
+  "type": "railcraft:rolling",
+  "key": {
+    "S": "minecraft:stone_bricks",
+    "C": "railcraft:silver_ingot"
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "result": {
+    "id": "arcanelocomotion:silver_banded_bricks",
+    "count": 8
+  }
+}

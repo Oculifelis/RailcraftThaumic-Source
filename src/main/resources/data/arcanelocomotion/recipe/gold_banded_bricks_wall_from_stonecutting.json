@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:gold_banded_bricks",
+  "result": {
+    "id": "arcanelocomotion:gold_banded_bricks_wall",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "neovitae"
+    }
+  ],
+  "type": "railcraft:rolling",
+  "key": {
+    "S": "minecraft:stone_bricks",
+    "C": "neovitae:demonite_trim_ingot"
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "result": {
+    "id": "arcanelocomotion:demonite_banded_bricks",
+    "count": 8
+  }
+}

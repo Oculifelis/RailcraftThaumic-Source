@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "arcanelocomotion:block/metallurgy_vyroxeres_banded_bricks"
+  }
+}

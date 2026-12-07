@@ -1,8 +1,7 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "building",
+  "type": "railcraft:rolling",
   "key": {
-    "S": "minecraft:bricks",
+    "S": "minecraft:stone_bricks",
     "C": "thaumaturge:ingot_thaumium"
   },
   "pattern": [

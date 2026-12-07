@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:forgotten_banded_bricks",
+  "result": {
+    "id": "arcanelocomotion:forgotten_banded_bricks_stairs",
+    "count": 1
+  }
+}
