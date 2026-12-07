@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "arcanelocomotion:block/runed_red_nether_stone_bricks",
+    "top": "arcanelocomotion:block/runed_red_nether_stone_bricks",
+    "side": "arcanelocomotion:block/runed_red_nether_stone_bricks"
+  }
+}

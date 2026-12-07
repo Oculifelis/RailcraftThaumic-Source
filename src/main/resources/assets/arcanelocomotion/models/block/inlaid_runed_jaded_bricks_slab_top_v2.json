@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "arcanelocomotion:block/inlaid_runed_jaded_bricks_2",
+    "top": "arcanelocomotion:block/inlaid_runed_jaded_bricks_2",
+    "side": "arcanelocomotion:block/inlaid_runed_jaded_bricks_2"
+  }
+}

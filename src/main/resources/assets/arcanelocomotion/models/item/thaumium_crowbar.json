@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/handheld",
   "textures": {
-    "layer0": "arcanelocomotion:item/thaumium_crowbar"
+    "layer0": "railcraft:item/iron_crowbar_arcanelocomotion_thaumium",
+    "layer1": "arcanelocomotion:item/thaumium_crowbar_outline"
   }
 }

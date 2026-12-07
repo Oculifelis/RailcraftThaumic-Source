@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "arcanelocomotion:block/inlaid_runed_infernal_bricks",
+    "top": "arcanelocomotion:block/inlaid_runed_infernal_bricks",
+    "side": "arcanelocomotion:block/inlaid_runed_infernal_bricks"
+  }
+}

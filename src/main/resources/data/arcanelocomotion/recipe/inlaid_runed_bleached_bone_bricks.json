@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": {
+      "item": "arcanelocomotion:runed_bleached_bone_bricks"
+    },
+    "C": {
+      "item": "minecraft:cyan_dye"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "result": {
+    "id": "arcanelocomotion:inlaid_runed_bleached_bone_bricks",
+    "count": 8
+  }
+}

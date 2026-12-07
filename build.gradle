@@ -16,6 +16,10 @@ repositories {
     mavenCentral()
     flatDir { dirs 'libs' }
     maven {
+        url = uri(providers.gradleProperty('fundamentumRepo').getOrElse('H:/AI_MC_Modding/Fundamentum/repo'))
+        content { includeGroup 'com.fundamentum' }
+    }
+    maven {
         name = 'Curios'
         url = 'https://maven.theillusivec4.top/'
         content { includeGroup 'top.theillusivec4.curios' }
@@ -33,6 +37,8 @@ repositories {
 }
 
 dependencies {
+    // Fundamentum (required): tooltip detail lines fold behind Shift.
+    implementation "com.fundamentum:fundamentum-neoforge:2.0.0+${minecraft_version}"
     // Thaumaturge for 1.21.1 (local copy, not committed)
     implementation files('libs/thaumaturge-1.21.1-NeoForge-1.1.0.jar')
     // JEI is optional: API only
@@ -89,6 +95,7 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             mod_license              : mod_license,
             mod_version              : mod_version,
             thaumaturge_version_range: thaumaturge_version_range,
+            fundamentum_version_range: fundamentum_version_range,
             railcraft_version_range  : railcraft_version_range,
     ]
     inputs.properties replaceProperties

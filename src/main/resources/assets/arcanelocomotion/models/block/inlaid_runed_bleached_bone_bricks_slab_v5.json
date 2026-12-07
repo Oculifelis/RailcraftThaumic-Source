@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "arcanelocomotion:block/inlaid_runed_bleached_bone_bricks_5",
+    "top": "arcanelocomotion:block/inlaid_runed_bleached_bone_bricks_5",
+    "side": "arcanelocomotion:block/inlaid_runed_bleached_bone_bricks_5"
+  }
+}

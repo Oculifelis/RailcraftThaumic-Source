@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": {
+      "item": "railcraft:quarried_bricks"
+    },
+    "C": {
+      "item": "minecraft:bone_meal"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "result": {
+    "id": "arcanelocomotion:bleached_bone_bricks",
+    "count": 8
+  }
+}
