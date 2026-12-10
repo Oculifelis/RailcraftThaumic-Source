@@ -1,13 +1,202 @@
 {
   "variants": {
-    "type=bottom": {
-      "model": "arcanelocomotion:block/runed_frostbound_bricks_slab"
-    },
-    "type=top": {
-      "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top"
-    },
-    "type=double": {
-      "model": "arcanelocomotion:block/runed_frostbound_bricks"
-    }
+    "type=bottom": [
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v1",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v2",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v3",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v4",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v5",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v6",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v7",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v8",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v9",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v10",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v11",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v12",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v13",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v14",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_v15",
+        "weight": 2
+      }
+    ],
+    "type=top": [
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v1",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v2",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v3",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v4",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v5",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v6",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v7",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v8",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v9",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v10",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v11",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v12",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v13",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v14",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_slab_top_v15",
+        "weight": 2
+      }
+    ],
+    "type=double": [
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v1",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v2",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v3",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v4",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v5",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v6",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v7",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v8",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v9",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v10",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v11",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v12",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v13",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v14",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_frostbound_bricks_v15",
+        "weight": 2
+      }
+    ]
   }
 }

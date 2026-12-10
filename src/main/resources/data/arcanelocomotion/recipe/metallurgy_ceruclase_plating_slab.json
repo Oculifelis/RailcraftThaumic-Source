@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": {
+      "item": "arcanelocomotion:metallurgy_ceruclase_plating"
+    }
+  },
+  "pattern": [
+    "SSS"
+  ],
+  "result": {
+    "id": "arcanelocomotion:metallurgy_ceruclase_plating_slab",
+    "count": 6
+  }
+}

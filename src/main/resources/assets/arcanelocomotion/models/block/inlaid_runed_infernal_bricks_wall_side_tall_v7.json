@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/template_wall_side_tall",
-  "textures": {
-    "wall": "arcanelocomotion:block/inlaid_runed_infernal_bricks_7"
-  }
-}

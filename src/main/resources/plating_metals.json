@@ -1,0 +1,238 @@
+[
+ {
+  "id": "steel",
+  "name": "Steel"
+ },
+ {
+  "id": "bronze",
+  "name": "Bronze"
+ },
+ {
+  "id": "brass",
+  "name": "Brass"
+ },
+ {
+  "id": "zinc",
+  "name": "Zinc"
+ },
+ {
+  "id": "metallurgy_adamantine",
+  "name": "Adamantine",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_alduorite",
+  "name": "Alduorite",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_amordrine",
+  "name": "Amordrine",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_angmallen",
+  "name": "Angmallen",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_astral_silver",
+  "name": "Astral Silver",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_atlarus",
+  "name": "Atlarus",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_black_steel",
+  "name": "Black Steel",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_carmot",
+  "name": "Carmot",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_celenegil",
+  "name": "Celenegil",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_ceruclase",
+  "name": "Ceruclase",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_copper",
+  "name": "Copper",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_damascus_steel",
+  "name": "Damascus Steel",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_deep_iron",
+  "name": "Deep Iron",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_desichalkos",
+  "name": "Desichalkos",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_electrum",
+  "name": "Electrum",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_etherium",
+  "name": "Etherium",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_eximite",
+  "name": "Eximite",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_haderoth",
+  "name": "Haderoth",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_hepatizon",
+  "name": "Hepatizon",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_ignatius",
+  "name": "Ignatius",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_infuscolium",
+  "name": "Infuscolium",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_inolashite",
+  "name": "Inolashite",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_kalendrite",
+  "name": "Kalendrite",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_krik",
+  "name": "Krik",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_lemurite",
+  "name": "Lemurite",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_lutetium",
+  "name": "Lutetium",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_manganese",
+  "name": "Manganese",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_meutoite",
+  "name": "Meutoite",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_midasium",
+  "name": "Midasium",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_mithril",
+  "name": "Mithril",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_orichalcum",
+  "name": "Orichalcum",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_osmium",
+  "name": "Osmium",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_oureclase",
+  "name": "Oureclase",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_platinum",
+  "name": "Platinum",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_prometheum",
+  "name": "Prometheum",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_quicksilver",
+  "name": "Quicksilver",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_rubracium",
+  "name": "Rubracium",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_sanguinite",
+  "name": "Sanguinite",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_shadow_iron",
+  "name": "Shadow Iron",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_shadow_steel",
+  "name": "Shadow Steel",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_silver",
+  "name": "Silver",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_tin",
+  "name": "Tin",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_vulcanite",
+  "name": "Vulcanite",
+  "mod": "metallurgy"
+ },
+ {
+  "id": "metallurgy_vyroxeres",
+  "name": "Vyroxeres",
+  "mod": "metallurgy"
+ }
+]

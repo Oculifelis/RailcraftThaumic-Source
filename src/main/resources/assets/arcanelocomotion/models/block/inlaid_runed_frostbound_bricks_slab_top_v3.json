@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "arcanelocomotion:block/inlaid_runed_frostbound_bricks_3",
-    "top": "arcanelocomotion:block/inlaid_runed_frostbound_bricks_3",
-    "side": "arcanelocomotion:block/inlaid_runed_frostbound_bricks_3"
-  }
-}

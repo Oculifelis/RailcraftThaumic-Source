@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arcanelocomotion:metallurgy_ceruclase_plating"
+  },
+  "result": {
+    "id": "arcanelocomotion:metallurgy_ceruclase_plating_wall",
+    "count": 1
+  }
+}

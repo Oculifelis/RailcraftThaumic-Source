@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arcanelocomotion:metallurgy_infuscolium_plating"
+  },
+  "result": {
+    "id": "arcanelocomotion:metallurgy_infuscolium_tread_plating",
+    "count": 1
+  }
+}

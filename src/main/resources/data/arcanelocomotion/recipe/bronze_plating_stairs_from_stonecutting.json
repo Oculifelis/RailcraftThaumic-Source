@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arcanelocomotion:bronze_plating"
+  },
+  "result": {
+    "id": "arcanelocomotion:bronze_plating_stairs",
+    "count": 1
+  }
+}

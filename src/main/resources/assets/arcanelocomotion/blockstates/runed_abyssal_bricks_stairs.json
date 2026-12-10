@@ -4,300 +4,492 @@
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "uvlock": true,
+        "y": 270,
+        "weight": 2
       }
     ],
     "facing=east,half=bottom,shape=inner_right": [
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "weight": 2
       }
     ],
     "facing=east,half=bottom,shape=outer_left": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "uvlock": true,
+        "y": 270,
+        "weight": 2
       }
     ],
     "facing=east,half=bottom,shape=outer_right": [
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "weight": 2
       }
     ],
     "facing=east,half=bottom,shape=straight": [
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v1"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v1",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v2"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v2",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v3"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v3",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v4"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v4",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v5"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v5",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v6"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v6",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v7"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v7",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v8"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v8",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v9"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v9",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v10"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v10",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v11"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v11",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v12",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v13",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v14",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v15",
+        "weight": 2
       }
     ],
     "facing=east,half=top,shape=inner_left": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "uvlock": true,
+        "x": 180,
+        "weight": 2
       }
     ],
     "facing=east,half=top,shape=inner_right": [
@@ -305,135 +497,211 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 2
       }
     ],
     "facing=east,half=top,shape=outer_left": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "uvlock": true,
+        "x": 180,
+        "weight": 2
       }
     ],
     "facing=east,half=top,shape=outer_right": [
@@ -441,445 +709,701 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 2
       }
     ],
     "facing=east,half=top,shape=straight": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v1",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v2",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v3",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v4",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v5",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v6",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v7",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v8",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v9",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v10",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v11",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v12",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v13",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v14",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v15",
+        "uvlock": true,
+        "x": 180,
+        "weight": 2
       }
     ],
     "facing=north,half=bottom,shape=inner_left": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "uvlock": true,
+        "y": 180,
+        "weight": 2
       }
     ],
     "facing=north,half=bottom,shape=inner_right": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "uvlock": true,
+        "y": 270,
+        "weight": 2
       }
     ],
     "facing=north,half=bottom,shape=outer_left": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "uvlock": true,
+        "y": 180,
+        "weight": 2
       }
     ],
     "facing=north,half=bottom,shape=outer_right": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "uvlock": true,
+        "y": 270,
+        "weight": 2
       }
     ],
     "facing=north,half=bottom,shape=straight": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v1",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v2",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v3",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v4",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v5",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v6",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v7",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v8",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v9",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v10",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v11",
         "uvlock": true,
-        "y": 270
+        "y": 270,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v12",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v13",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v14",
+        "uvlock": true,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v15",
+        "uvlock": true,
+        "y": 270,
+        "weight": 2
       }
     ],
     "facing=north,half=top,shape=inner_left": [
@@ -887,135 +1411,211 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 2
       }
     ],
     "facing=north,half=top,shape=inner_right": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "uvlock": true,
+        "x": 180,
+        "weight": 2
       }
     ],
     "facing=north,half=top,shape=outer_left": [
@@ -1023,135 +1623,211 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 2
       }
     ],
     "facing=north,half=top,shape=outer_right": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
         "uvlock": true,
-        "x": 180
+        "x": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "uvlock": true,
+        "x": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "uvlock": true,
+        "x": 180,
+        "weight": 2
       }
     ],
     "facing=north,half=top,shape=straight": [
@@ -1159,335 +1835,539 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v1",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v2",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v3",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v4",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v5",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v6",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v7",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v8",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v9",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v10",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v11",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 2
       }
     ],
     "facing=south,half=bottom,shape=inner_left": [
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "weight": 2
       }
     ],
     "facing=south,half=bottom,shape=inner_right": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "uvlock": true,
+        "y": 90,
+        "weight": 2
       }
     ],
     "facing=south,half=bottom,shape=outer_left": [
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
+        "weight": 3
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
+        "weight": 2
       },
       {
-        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11"
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "weight": 2
       }
     ],
     "facing=south,half=bottom,shape=outer_right": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "uvlock": true,
+        "y": 90,
+        "weight": 2
       }
     ],
     "facing=south,half=bottom,shape=straight": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v1",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v2",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v3",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v4",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v5",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v6",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v7",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v8",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v9",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v10",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v11",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v12",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v13",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v14",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v15",
+        "uvlock": true,
+        "y": 90,
+        "weight": 2
       }
     ],
     "facing=south,half=top,shape=inner_left": [
@@ -1495,73 +2375,113 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 2
       }
     ],
     "facing=south,half=top,shape=inner_right": [
@@ -1569,73 +2489,113 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 2
       }
     ],
     "facing=south,half=top,shape=outer_left": [
@@ -1643,73 +2603,113 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 2
       }
     ],
     "facing=south,half=top,shape=outer_right": [
@@ -1717,73 +2717,113 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 2
       }
     ],
     "facing=south,half=top,shape=straight": [
@@ -1791,383 +2831,603 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v1",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v2",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v3",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v4",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v5",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v6",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v7",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v8",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v9",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v10",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v11",
         "uvlock": true,
         "x": 180,
-        "y": 90
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 90,
+        "weight": 2
       }
     ],
     "facing=west,half=bottom,shape=inner_left": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "uvlock": true,
+        "y": 90,
+        "weight": 2
       }
     ],
     "facing=west,half=bottom,shape=inner_right": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "uvlock": true,
+        "y": 180,
+        "weight": 2
       }
     ],
     "facing=west,half=bottom,shape=outer_left": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
         "uvlock": true,
-        "y": 90
+        "y": 90,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "uvlock": true,
+        "y": 90,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "uvlock": true,
+        "y": 90,
+        "weight": 2
       }
     ],
     "facing=west,half=bottom,shape=outer_right": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "uvlock": true,
+        "y": 180,
+        "weight": 2
       }
     ],
     "facing=west,half=bottom,shape=straight": [
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v1",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v2",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v3",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v4",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v5",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v6",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v7",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v8",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v9",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v10",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v11",
         "uvlock": true,
-        "y": 180
+        "y": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v12",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v13",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v14",
+        "uvlock": true,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v15",
+        "uvlock": true,
+        "y": 180,
+        "weight": 2
       }
     ],
     "facing=west,half=top,shape=inner_left": [
@@ -2175,73 +3435,113 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 2
       }
     ],
     "facing=west,half=top,shape=inner_right": [
@@ -2249,73 +3549,113 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v1",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v2",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v3",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v4",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v5",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v6",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v7",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v8",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v9",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v10",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v11",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_inner_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 2
       }
     ],
     "facing=west,half=top,shape=outer_left": [
@@ -2323,73 +3663,113 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 2
       }
     ],
     "facing=west,half=top,shape=outer_right": [
@@ -2397,73 +3777,113 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v1",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v2",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v3",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v4",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v5",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v6",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v7",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v8",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v9",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v10",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v11",
         "uvlock": true,
         "x": 180,
-        "y": 270
+        "y": 270,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_outer_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 270,
+        "weight": 2
       }
     ],
     "facing=west,half=top,shape=straight": [
@@ -2471,73 +3891,113 @@
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v1",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v2",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v3",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v4",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 3
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v5",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v6",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v7",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v8",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v9",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v10",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
       },
       {
         "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v11",
         "uvlock": true,
         "x": 180,
-        "y": 180
+        "y": 180,
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v12",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v13",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v14",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_abyssal_bricks_stairs_v15",
+        "uvlock": true,
+        "x": 180,
+        "y": 180,
+        "weight": 2
       }
     ]
   }

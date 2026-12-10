@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arcanelocomotion:metallurgy_eximite_plating"
+  },
+  "result": {
+    "id": "arcanelocomotion:metallurgy_eximite_tread_plating",
+    "count": 1
+  }
+}
