@@ -8,7 +8,7 @@ public final class RTConfig {
 
     static {
         ModConfigSpec.Builder b = new ModConfigSpec.Builder();
-        METALLURGY_TINT = b.comment("Use Metallurgy's colours for the banded bricks of metals both mods make (needs Metallurgy).")
+        METALLURGY_TINT = b.comment("Use Metallurgy's colours for the banded bricks and plating of metals both mods make (needs Metallurgy).")
                 .define("metallurgyTint", true);
         SPEC = b.build();
     }

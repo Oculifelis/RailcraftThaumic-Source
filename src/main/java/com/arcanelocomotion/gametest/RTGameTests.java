@@ -26,6 +26,13 @@ import net.neoforged.neoforge.common.util.FakePlayerFactory;
 import java.util.function.Consumer;
 import mods.railcraft.world.entity.vehicle.locomotive.Locomotive;
 import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.block.state.properties.SlabType;
+import net.minecraft.world.level.block.state.properties.Half;
+import net.minecraft.world.level.block.StairBlock;
+import net.minecraft.world.level.block.SlabBlock;
+import net.minecraft.nbt.NbtOps;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
@@ -78,7 +85,8 @@ public final class RTGameTests {
             new Test("spectral_rod_needs_wand_vis_in_survival", RTGameTests::spectralCost, 20),
             new Test("eldritch_cart_is_fast_fireproof_and_warps", RTGameTests::eldritch, 20),
             new Test("aura_locomotive_runs_on_vis", RTGameTests::auraLoco, 20),
-            new Test("every_block_has_a_loot_table", RTGameTests::lootTables, 20));
+            new Test("every_block_has_a_loot_table", RTGameTests::lootTables, 20),
+            new Test("removed_ids_load_as_their_replacements", RTGameTests::removedIds, 20));
 
     static {
         for (Test t : TESTS) {
@@ -358,6 +366,29 @@ public final class RTGameTests {
             }
             var key = block.getLootTable().orElseThrow();
             h.assertTrue(tables.getLootTable(key) != LootTable.EMPTY, "loot table for " + holder.getId());
+        }
+        h.succeed();
+    }
+
+    private static void removedIds(GameTestHelper h) {
+        h.assertValueEqual(RTRegistry.REMOVED_IDS.size(), 36, "nine removed sets, four ids each");
+        for (var e : RTRegistry.REMOVED_IDS.entrySet()) {
+            Identifier from = ArcaneLocomotion.id(e.getKey());
+            Identifier to = ArcaneLocomotion.id(e.getValue());
+            h.assertTrue(BuiltInRegistries.BLOCK.containsKey(to) && BuiltInRegistries.ITEM.containsKey(to), "replacement exists: " + to);
+            h.assertTrue(BuiltInRegistries.BLOCK.getValue(from) == BuiltInRegistries.BLOCK.getValue(to), "block alias " + from);
+            h.assertTrue(BuiltInRegistries.ITEM.getValue(from) == BuiltInRegistries.ITEM.getValue(to), "item alias " + from);
+        }
+        // a saved top slab and a saved stair keep their state when read under the old id, as a chunk would read them
+        BlockState slab = BuiltInRegistries.BLOCK.getValue(ArcaneLocomotion.id("runed_sandy_bricks_slab")).defaultBlockState()
+                .setValue(SlabBlock.TYPE, SlabType.TOP);
+        BlockState stairs = BuiltInRegistries.BLOCK.getValue(ArcaneLocomotion.id("runed_infernal_bricks_stairs")).defaultBlockState()
+                .setValue(StairBlock.FACING, Direction.WEST).setValue(StairBlock.HALF, Half.TOP);
+        for (BlockState state : List.of(slab, stairs)) {
+            CompoundTag tag = (CompoundTag) BlockState.CODEC.encodeStart(NbtOps.INSTANCE, state).getOrThrow();
+            String name = BuiltInRegistries.BLOCK.getKey(state.getBlock()).getPath();
+            tag.putString("Name", ArcaneLocomotion.id("inlaid_" + name).toString());
+            h.assertValueEqual(BlockState.CODEC.parse(NbtOps.INSTANCE, tag).getOrThrow(), state, "old " + name + " keeps its state");
         }
         h.succeed();
     }

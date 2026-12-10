@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:zinc_plating",
+  "result": {
+    "id": "arcanelocomotion:zinc_plating_wall",
+    "count": 1
+  }
+}

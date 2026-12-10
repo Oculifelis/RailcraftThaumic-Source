@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "arcanelocomotion:block/metallurgy_vulcanite_plating",
+    "top": "arcanelocomotion:block/metallurgy_vulcanite_plating",
+    "side": "arcanelocomotion:block/metallurgy_vulcanite_plating"
+  }
+}

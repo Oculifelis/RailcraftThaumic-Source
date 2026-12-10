@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:metallurgy_lutetium_tread_plating",
+  "result": {
+    "id": "arcanelocomotion:metallurgy_lutetium_tread_plating_slab",
+    "count": 2
+  }
+}

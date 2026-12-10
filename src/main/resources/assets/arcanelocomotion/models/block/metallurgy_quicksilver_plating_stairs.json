@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "arcanelocomotion:block/metallurgy_quicksilver_plating",
+    "top": "arcanelocomotion:block/metallurgy_quicksilver_plating",
+    "side": "arcanelocomotion:block/metallurgy_quicksilver_plating"
+  }
+}

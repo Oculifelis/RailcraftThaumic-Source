@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "arcanelocomotion:inlaid_runed_sandy_bricks",
-  "result": {
-    "id": "arcanelocomotion:inlaid_runed_sandy_bricks_stairs",
-    "count": 1
-  }
-}

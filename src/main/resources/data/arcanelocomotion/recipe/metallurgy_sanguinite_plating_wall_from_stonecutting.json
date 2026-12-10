@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:metallurgy_sanguinite_plating",
+  "result": {
+    "id": "arcanelocomotion:metallurgy_sanguinite_plating_wall",
+    "count": 1
+  }
+}
