@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": {
+      "item": "railcraft:steel_plate"
+    },
+    "C": {
+      "item": "railcraft:steel_ingot"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SCS",
+    "SSS"
+  ],
+  "result": {
+    "id": "arcanelocomotion:steel_plating",
+    "count": 8
+  }
+}

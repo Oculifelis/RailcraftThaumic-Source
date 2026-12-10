@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "arcanelocomotion:block/metallurgy_adamantine_tread_plating_wall"
+  }
+}

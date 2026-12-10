@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/template_wall_side",
-  "textures": {
-    "wall": "arcanelocomotion:block/inlaid_runed_red_nether_stone_bricks_7"
-  }
-}

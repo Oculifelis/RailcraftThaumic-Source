@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arcanelocomotion:zinc_plating"
+  },
+  "result": {
+    "id": "arcanelocomotion:zinc_tread_plating",
+    "count": 1
+  }
+}

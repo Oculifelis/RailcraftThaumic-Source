@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arcanelocomotion:metallurgy_krik_tread_plating"
+  },
+  "result": {
+    "id": "arcanelocomotion:metallurgy_krik_tread_plating_stairs",
+    "count": 1
+  }
+}

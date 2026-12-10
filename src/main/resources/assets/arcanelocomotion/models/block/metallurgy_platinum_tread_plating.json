@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "arcanelocomotion:block/metallurgy_platinum_tread_plating"
+  }
+}

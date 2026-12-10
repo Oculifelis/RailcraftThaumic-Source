@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "arcanelocomotion:block/metallurgy_astral_silver_plating",
+    "top": "arcanelocomotion:block/metallurgy_astral_silver_plating",
+    "side": "arcanelocomotion:block/metallurgy_astral_silver_plating"
+  }
+}

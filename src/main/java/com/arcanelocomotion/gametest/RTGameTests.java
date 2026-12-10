@@ -20,10 +20,18 @@ import com.leclowndu93150.thaumaturge.api.aura.AuraHelper;
 import com.leclowndu93150.thaumaturge.api.warp.WarpHelper;
 import com.leclowndu93150.thaumaturge.api.warp.WarpType;
 import com.mojang.authlib.GameProfile;
+import java.util.List;
 import java.util.UUID;
 import net.neoforged.neoforge.common.util.FakePlayerFactory;
 import mods.railcraft.world.entity.vehicle.locomotive.Locomotive;
 import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.block.state.properties.SlabType;
+import net.minecraft.world.level.block.state.properties.Half;
+import net.minecraft.world.level.block.StairBlock;
+import net.minecraft.world.level.block.SlabBlock;
+import net.minecraft.nbt.NbtOps;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
@@ -320,7 +328,9 @@ public final class RTGameTests {
     public static void lootTables(GameTestHelper h) {
         long recipes = h.getLevel().getRecipeManager().getRecipeIds()
                 .filter(id -> id.getNamespace().equals(ArcaneLocomotion.MODID)).count();
-        h.assertValueEqual(recipes, 54L + 18L + 7L * 27 + 7L * RTRegistry.BANDED.size(), "all crafting, stonecutting and arcane recipes load");
+        // 7 per stone set (the nine inlaid sets left in 0.7.0), 8 per plating set, 7 per banded set
+        h.assertValueEqual(recipes, 54L + 18L + 7L * 18 + 8L * RTRegistry.PLATING.size() + 7L * RTRegistry.BANDED.size(),
+                "all crafting, stonecutting and arcane recipes load");
         var tables = h.getLevel().getServer().reloadableRegistries();
         for (var holder : RTRegistry.BLOCKS.getEntries()) {
             Block block = holder.get();
@@ -329,6 +339,30 @@ public final class RTGameTests {
             }
             var key = block.getLootTable();
             h.assertTrue(tables.getLootTable(key) != LootTable.EMPTY, "loot table for " + holder.getId());
+        }
+        h.succeed();
+    }
+
+    @GameTest(template = "arena", timeoutTicks = 20)
+    public static void removedIds(GameTestHelper h) {
+        h.assertValueEqual(RTRegistry.REMOVED_IDS.size(), 36, "nine removed sets, four ids each");
+        for (var e : RTRegistry.REMOVED_IDS.entrySet()) {
+            ResourceLocation from = ArcaneLocomotion.id(e.getKey());
+            ResourceLocation to = ArcaneLocomotion.id(e.getValue());
+            h.assertTrue(BuiltInRegistries.BLOCK.containsKey(to) && BuiltInRegistries.ITEM.containsKey(to), "replacement exists: " + to);
+            h.assertTrue(BuiltInRegistries.BLOCK.get(from) == BuiltInRegistries.BLOCK.get(to), "block alias " + from);
+            h.assertTrue(BuiltInRegistries.ITEM.get(from) == BuiltInRegistries.ITEM.get(to), "item alias " + from);
+        }
+        // a saved top slab and a saved stair keep their state when read under the old id, as a chunk would read them
+        BlockState slab = BuiltInRegistries.BLOCK.get(ArcaneLocomotion.id("runed_sandy_bricks_slab")).defaultBlockState()
+                .setValue(SlabBlock.TYPE, SlabType.TOP);
+        BlockState stairs = BuiltInRegistries.BLOCK.get(ArcaneLocomotion.id("runed_infernal_bricks_stairs")).defaultBlockState()
+                .setValue(StairBlock.FACING, Direction.WEST).setValue(StairBlock.HALF, Half.TOP);
+        for (BlockState state : List.of(slab, stairs)) {
+            CompoundTag tag = (CompoundTag) BlockState.CODEC.encodeStart(NbtOps.INSTANCE, state).getOrThrow();
+            String name = BuiltInRegistries.BLOCK.getKey(state.getBlock()).getPath();
+            tag.putString("Name", ArcaneLocomotion.id("inlaid_" + name).toString());
+            h.assertValueEqual(BlockState.CODEC.parse(NbtOps.INSTANCE, tag).getOrThrow(), state, "old " + name + " keeps its state");
         }
         h.succeed();
     }

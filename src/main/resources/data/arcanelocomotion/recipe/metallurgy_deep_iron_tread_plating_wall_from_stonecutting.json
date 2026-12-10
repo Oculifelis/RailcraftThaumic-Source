@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "arcanelocomotion:metallurgy_deep_iron_tread_plating"
+  },
+  "result": {
+    "id": "arcanelocomotion:metallurgy_deep_iron_tread_plating_wall",
+    "count": 1
+  }
+}

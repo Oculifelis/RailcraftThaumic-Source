@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "arcanelocomotion:block/inlaid_runed_red_nether_stone_bricks"
-  }
-}
