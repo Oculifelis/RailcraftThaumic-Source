@@ -29,7 +29,10 @@ import com.google.gson.JsonParser;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.function.Function;
 import java.util.function.Supplier;
 import mods.railcraft.tags.RailcraftTags;
@@ -193,20 +196,22 @@ public final class RTRegistry {
             deco("pearlized_bricks", Blocks.STONE_BRICKS),
             deco("runed_pearlized_bricks", Blocks.STONE_BRICKS),
             deco("sandy_bricks", Blocks.STONE_BRICKS),
-            deco("runed_sandy_bricks", Blocks.STONE_BRICKS),
-            // the same stones runed with an inlay in a colour of their own
-            deco("inlaid_runed_bleached_bone_bricks", Blocks.STONE_BRICKS),
-            deco("inlaid_runed_bloodstained_bricks", Blocks.STONE_BRICKS),
-            deco("inlaid_runed_frostbound_bricks", Blocks.STONE_BRICKS),
-            deco("inlaid_runed_infernal_bricks", Blocks.NETHER_BRICKS),
-            deco("inlaid_runed_jaded_bricks", Blocks.STONE_BRICKS),
-            deco("inlaid_runed_nether_stone_bricks", Blocks.NETHER_BRICKS),
-            deco("inlaid_runed_red_nether_stone_bricks", Blocks.NETHER_BRICKS),
-            deco("inlaid_runed_pearlized_bricks", Blocks.STONE_BRICKS),
-            deco("inlaid_runed_sandy_bricks", Blocks.STONE_BRICKS));
+            deco("runed_sandy_bricks", Blocks.STONE_BRICKS));
+
+    /** Riveted plating and tread plating for each plain metal in plating_metals.json (Railcraft's steel, bronze, brass, zinc,
+     *  and Metallurgy's metals, those registered only when Metallurgy is loaded). */
+    public static final List<DecoSet> PLATING = platingSets();
 
     /** One banded brick set per metal in banded_metals.json, registered only when the metal's source mod is loaded. */
     public static final List<DecoSet> BANDED = bandedSets();
+
+    /** The id suffixes of one decorative set: block, slab, stairs, wall. */
+    public static final List<String> DECO_PARTS = List.of("", "_slab", "_stairs", "_wall");
+
+    /** Ids that left the mod, each read as the block that replaced it. removed_ids.json maps an old set name to the new one;
+     *  the block, slab, stairs and wall of the set are aliased in the block and item registries, so old worlds and
+     *  inventories load them as the new blocks with their slab, stair and wall states. */
+    public static final Map<String, String> REMOVED_IDS = removedIds();
 
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> TAB = TABS.register("main", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.arcanelocomotion"))
@@ -227,6 +232,40 @@ public final class RTRegistry {
         DeferredBlock<B> block = BLOCKS.registerBlock(name, ctor, props);
         tab(ITEMS.registerSimpleBlockItem(name, block));
         return block;
+    }
+
+    private static List<DecoSet> platingSets() {
+        List<DecoSet> sets = new ArrayList<>();
+        try (var in = RTRegistry.class.getResourceAsStream("/plating_metals.json")) {
+            JsonArray rows = JsonParser.parseReader(new InputStreamReader(in, StandardCharsets.UTF_8)).getAsJsonArray();
+            for (JsonElement e : rows) {
+                JsonObject row = e.getAsJsonObject();
+                String id = row.get("id").getAsString();
+                if (row.has("mod") && !row.get("mod").isJsonNull() && !ModList.get().isLoaded(row.get("mod").getAsString())) {
+                    continue;
+                }
+                sets.add(deco(id + "_plating", Blocks.IRON_BLOCK));
+                sets.add(deco(id + "_tread_plating", Blocks.IRON_BLOCK));
+            }
+        } catch (java.io.IOException | NullPointerException ex) {
+            throw new IllegalStateException("plating_metals.json is missing", ex);
+        }
+        return List.copyOf(sets);
+    }
+
+    private static Map<String, String> removedIds() {
+        Map<String, String> ids = new LinkedHashMap<>();
+        try (var in = RTRegistry.class.getResourceAsStream("/removed_ids.json")) {
+            JsonObject sets = JsonParser.parseReader(new InputStreamReader(in, StandardCharsets.UTF_8)).getAsJsonObject();
+            for (var e : sets.entrySet()) {
+                for (String part : DECO_PARTS) {
+                    ids.put(e.getKey() + part, e.getValue().getAsString() + part);
+                }
+            }
+        } catch (java.io.IOException | NullPointerException ex) {
+            throw new IllegalStateException("removed_ids.json is missing", ex);
+        }
+        return Collections.unmodifiableMap(ids);
     }
 
     private static List<DecoSet> bandedSets() {
@@ -275,7 +314,14 @@ public final class RTRegistry {
         }
     }
 
+    private static void aliasRemovedIds(DeferredRegister<?> reg) {
+        REMOVED_IDS.forEach((from, to) -> reg.addAlias(ArcaneLocomotion.id(from), ArcaneLocomotion.id(to)));
+    }
+
     static void register(IEventBus bus) {
+        // Removed ids load as the ids that replaced them.
+        aliasRemovedIds(BLOCKS);
+        aliasRemovedIds(ITEMS);
         // Worlds from before the rename (mod id railcraftthaumic) keep their things: alias every old id to the new one.
         oldIds(COMPONENTS);
         oldIds(ITEMS);

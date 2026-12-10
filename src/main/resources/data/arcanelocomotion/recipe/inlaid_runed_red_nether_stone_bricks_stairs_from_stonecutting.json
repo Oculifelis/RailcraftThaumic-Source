@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "arcanelocomotion:inlaid_runed_red_nether_stone_bricks",
-  "result": {
-    "id": "arcanelocomotion:inlaid_runed_red_nether_stone_bricks_stairs",
-    "count": 1
-  }
-}

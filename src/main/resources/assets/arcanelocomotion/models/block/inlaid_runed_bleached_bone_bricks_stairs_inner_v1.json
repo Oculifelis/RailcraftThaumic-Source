@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "arcanelocomotion:block/inlaid_runed_bleached_bone_bricks_1",
-    "top": "arcanelocomotion:block/inlaid_runed_bleached_bone_bricks_1",
-    "side": "arcanelocomotion:block/inlaid_runed_bleached_bone_bricks_1"
-  }
-}

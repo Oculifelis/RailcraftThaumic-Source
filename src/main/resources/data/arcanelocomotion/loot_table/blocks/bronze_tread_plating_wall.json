@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "arcanelocomotion:blocks/bronze_tread_plating_wall",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "arcanelocomotion:bronze_tread_plating_wall"
+        }
+      ]
+    }
+  ]
+}

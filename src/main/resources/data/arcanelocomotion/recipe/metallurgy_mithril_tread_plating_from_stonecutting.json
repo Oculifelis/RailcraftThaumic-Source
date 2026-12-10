@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:metallurgy_mithril_plating",
+  "result": {
+    "id": "arcanelocomotion:metallurgy_mithril_tread_plating",
+    "count": 1
+  }
+}

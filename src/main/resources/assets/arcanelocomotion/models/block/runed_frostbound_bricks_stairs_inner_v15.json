@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "arcanelocomotion:block/runed_frostbound_bricks_15",
+    "top": "arcanelocomotion:block/runed_frostbound_bricks_15",
+    "side": "arcanelocomotion:block/runed_frostbound_bricks_15"
+  }
+}

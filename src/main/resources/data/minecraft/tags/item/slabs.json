@@ -27,15 +27,366 @@
     "arcanelocomotion:runed_pearlized_bricks_slab",
     "arcanelocomotion:sandy_bricks_slab",
     "arcanelocomotion:runed_sandy_bricks_slab",
-    "arcanelocomotion:inlaid_runed_bleached_bone_bricks_slab",
-    "arcanelocomotion:inlaid_runed_bloodstained_bricks_slab",
-    "arcanelocomotion:inlaid_runed_frostbound_bricks_slab",
-    "arcanelocomotion:inlaid_runed_infernal_bricks_slab",
-    "arcanelocomotion:inlaid_runed_jaded_bricks_slab",
-    "arcanelocomotion:inlaid_runed_nether_stone_bricks_slab",
-    "arcanelocomotion:inlaid_runed_red_nether_stone_bricks_slab",
-    "arcanelocomotion:inlaid_runed_pearlized_bricks_slab",
-    "arcanelocomotion:inlaid_runed_sandy_bricks_slab",
+    "arcanelocomotion:steel_plating_slab",
+    "arcanelocomotion:steel_tread_plating_slab",
+    "arcanelocomotion:bronze_plating_slab",
+    "arcanelocomotion:bronze_tread_plating_slab",
+    "arcanelocomotion:brass_plating_slab",
+    "arcanelocomotion:brass_tread_plating_slab",
+    "arcanelocomotion:zinc_plating_slab",
+    "arcanelocomotion:zinc_tread_plating_slab",
+    {
+      "id": "arcanelocomotion:metallurgy_adamantine_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_adamantine_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_alduorite_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_alduorite_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_amordrine_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_amordrine_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_angmallen_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_angmallen_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_astral_silver_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_astral_silver_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_atlarus_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_atlarus_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_black_steel_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_black_steel_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_carmot_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_carmot_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_celenegil_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_celenegil_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_ceruclase_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_ceruclase_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_copper_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_copper_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_damascus_steel_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_damascus_steel_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_deep_iron_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_deep_iron_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_desichalkos_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_desichalkos_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_electrum_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_electrum_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_etherium_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_etherium_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_eximite_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_eximite_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_haderoth_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_haderoth_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_hepatizon_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_hepatizon_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_ignatius_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_ignatius_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_infuscolium_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_infuscolium_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_inolashite_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_inolashite_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_kalendrite_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_kalendrite_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_krik_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_krik_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_lemurite_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_lemurite_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_lutetium_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_lutetium_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_manganese_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_manganese_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_meutoite_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_meutoite_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_midasium_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_midasium_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_mithril_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_mithril_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_orichalcum_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_orichalcum_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_osmium_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_osmium_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_oureclase_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_oureclase_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_platinum_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_platinum_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_prometheum_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_prometheum_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_quicksilver_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_quicksilver_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_rubracium_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_rubracium_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_sanguinite_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_sanguinite_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_shadow_iron_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_shadow_iron_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_shadow_steel_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_shadow_steel_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_silver_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_silver_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_tin_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_tin_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_vulcanite_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_vulcanite_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_vyroxeres_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:metallurgy_vyroxeres_tread_plating_slab",
+      "required": false
+    },
     {
       "id": "arcanelocomotion:void_banded_bricks_slab",
       "required": false

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "arcanelocomotion:block/metallurgy_black_steel_tread_plating",
+    "top": "arcanelocomotion:block/metallurgy_black_steel_tread_plating",
+    "side": "arcanelocomotion:block/metallurgy_black_steel_tread_plating"
+  }
+}

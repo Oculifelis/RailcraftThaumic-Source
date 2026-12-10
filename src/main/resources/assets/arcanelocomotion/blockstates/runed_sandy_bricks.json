@@ -1,7 +1,70 @@
 {
   "variants": {
-    "": {
-      "model": "arcanelocomotion:block/runed_sandy_bricks"
-    }
+    "": [
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v1",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v2",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v3",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v4",
+        "weight": 3
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v5",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v6",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v7",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v8",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v9",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v10",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v11",
+        "weight": 2
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v12",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v13",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v14",
+        "weight": 1
+      },
+      {
+        "model": "arcanelocomotion:block/runed_sandy_bricks_v15",
+        "weight": 2
+      }
+    ]
   }
 }

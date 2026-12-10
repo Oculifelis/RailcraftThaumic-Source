@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "arcanelocomotion:block/bronze_plating",
+    "top": "arcanelocomotion:block/bronze_plating",
+    "side": "arcanelocomotion:block/bronze_plating"
+  }
+}

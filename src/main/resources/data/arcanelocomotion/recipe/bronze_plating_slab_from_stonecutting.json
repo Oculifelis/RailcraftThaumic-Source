@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:bronze_plating",
+  "result": {
+    "id": "arcanelocomotion:bronze_plating_slab",
+    "count": 2
+  }
+}

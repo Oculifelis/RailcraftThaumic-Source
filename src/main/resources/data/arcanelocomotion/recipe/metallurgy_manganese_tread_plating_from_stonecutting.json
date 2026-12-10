@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:metallurgy_manganese_plating",
+  "result": {
+    "id": "arcanelocomotion:metallurgy_manganese_tread_plating",
+    "count": 1
+  }
+}

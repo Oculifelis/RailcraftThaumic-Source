@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "arcanelocomotion:brass_tread_plating",
+  "result": {
+    "id": "arcanelocomotion:brass_plating",
+    "count": 1
+  }
+}

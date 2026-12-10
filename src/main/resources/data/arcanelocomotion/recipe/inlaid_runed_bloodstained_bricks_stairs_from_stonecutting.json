@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "arcanelocomotion:inlaid_runed_bloodstained_bricks",
-  "result": {
-    "id": "arcanelocomotion:inlaid_runed_bloodstained_bricks_stairs",
-    "count": 1
-  }
-}

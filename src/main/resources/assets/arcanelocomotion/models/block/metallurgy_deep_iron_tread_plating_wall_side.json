@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_side",
+  "textures": {
+    "wall": "arcanelocomotion:block/metallurgy_deep_iron_tread_plating_wall"
+  }
+}

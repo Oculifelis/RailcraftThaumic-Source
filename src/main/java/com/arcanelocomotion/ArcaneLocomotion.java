@@ -49,7 +49,7 @@ public final class ArcaneLocomotion {
             return;
         }
         event.addPackFinders(Identifier.fromNamespaceAndPath(MODID, "resourcepacks/metallurgy_tint"), PackType.CLIENT_RESOURCES,
-                Component.literal("Metallurgy banded brick colours"), PackSource.BUILT_IN, true, Pack.Position.TOP);
+                Component.literal("Metallurgy metal colours"), PackSource.BUILT_IN, true, Pack.Position.TOP);
     }
 
     public static Identifier id(String path) {
