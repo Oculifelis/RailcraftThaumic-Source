@@ -1,8 +1,14 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "fieldframe"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "ender_banded_bricks_stairs"
+      ]
     }
   ],
   "type": "minecraft:block",

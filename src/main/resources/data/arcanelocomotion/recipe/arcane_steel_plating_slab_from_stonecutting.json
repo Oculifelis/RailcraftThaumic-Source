@@ -1,4 +1,13 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "arcane_steel_plating",
+        "arcane_steel_plating_slab"
+      ]
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": {
     "item": "arcanelocomotion:arcane_steel_plating"

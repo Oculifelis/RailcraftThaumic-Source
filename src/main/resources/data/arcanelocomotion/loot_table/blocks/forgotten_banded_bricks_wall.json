@@ -1,8 +1,14 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "undergarden"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "forgotten_banded_bricks_wall"
+      ]
     }
   ],
   "type": "minecraft:block",

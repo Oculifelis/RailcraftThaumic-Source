@@ -11,7 +11,6 @@ import net.minecraft.server.packs.repository.Pack;
 import net.minecraft.server.packs.repository.PackSource;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
-import net.neoforged.fml.ModList;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.neoforge.event.AddPackFindersEvent;
 import net.neoforged.fml.common.Mod;
@@ -29,6 +28,9 @@ public final class ArcaneLocomotion {
 
     public ArcaneLocomotion(IEventBus modBus, ModContainer container) {
         container.registerConfig(ModConfig.Type.COMMON, RTConfig.SPEC);
+        // Startup switches load here, before RTRegistry decides what to register.
+        container.registerConfig(ModConfig.Type.STARTUP, RTSwitches.SPEC);
+        RTConditions.register(modBus);
         RTRegistry.register(modBus);
         RTDataMaps.register(modBus);
         modBus.addListener(ArcaneLocomotion::capabilities);
@@ -36,14 +38,20 @@ public final class ArcaneLocomotion {
     }
 
     private static void capabilities(RegisterCapabilitiesEvent event) {
-        event.registerBlockEntity(EssentiaCapabilities.TRANSPORT, RTRegistry.ESSENTIA_LOADER_BE.get(), (be, dir) -> be);
-        event.registerBlockEntity(EssentiaCapabilities.TRANSPORT, RTRegistry.ARCANE_BOOSTER_BE.get(), (be, dir) -> be);
-        event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, RTRegistry.GOLEM_STATION_BE.get(), (be, dir) -> be.handler());
+        if (RTRegistry.ESSENTIA_LOADER_BE.isBound()) {
+            event.registerBlockEntity(EssentiaCapabilities.TRANSPORT, RTRegistry.ESSENTIA_LOADER_BE.get(), (be, dir) -> be);
+        }
+        if (RTRegistry.ARCANE_BOOSTER_BE.isBound()) {
+            event.registerBlockEntity(EssentiaCapabilities.TRANSPORT, RTRegistry.ARCANE_BOOSTER_BE.get(), (be, dir) -> be);
+        }
+        if (RTRegistry.GOLEM_STATION_BE.isBound()) {
+            event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, RTRegistry.GOLEM_STATION_BE.get(), (be, dir) -> be.handler());
+        }
     }
 
-    /** Banded bricks of metals that Metallurgy also makes take Metallurgy's colours while it is loaded and the option is on. */
+    /** Banded bricks of metals that Metallurgy also makes take Metallurgy's colours while it is loaded and both options are on. */
     private static void packs(AddPackFindersEvent event) {
-        if (event.getPackType() != PackType.CLIENT_RESOURCES || !ModList.get().isLoaded("metallurgy") || !RTConfig.metallurgyTint()) {
+        if (event.getPackType() != PackType.CLIENT_RESOURCES || !RTSwitches.compat("metallurgy") || !RTConfig.metallurgyTint()) {
             return;
         }
         event.addPackFinders(ResourceLocation.fromNamespaceAndPath(MODID, "resourcepacks/metallurgy_tint"), PackType.CLIENT_RESOURCES,

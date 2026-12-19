@@ -1,8 +1,14 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "primalartifice"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "alkimium_banded_bricks"
+      ]
     }
   ],
   "type": "railcraft:rolling",

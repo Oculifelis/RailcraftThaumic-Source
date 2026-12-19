@@ -1,4 +1,13 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "jaded_bricks",
+        "jaded_bricks_slab"
+      ]
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": {
     "item": "arcanelocomotion:jaded_bricks"

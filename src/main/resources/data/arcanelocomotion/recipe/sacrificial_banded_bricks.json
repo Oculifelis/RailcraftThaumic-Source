@@ -1,12 +1,18 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "praxismechanica"
     },
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "neovitae"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "sacrificial_banded_bricks"
+      ]
     }
   ],
   "type": "railcraft:rolling",

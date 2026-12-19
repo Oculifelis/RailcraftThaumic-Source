@@ -1,4 +1,12 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "runed_frostbound_bricks"
+      ]
+    }
+  ],
   "type": "minecraft:block",
   "random_sequence": "arcanelocomotion:blocks/runed_frostbound_bricks",
   "pools": [

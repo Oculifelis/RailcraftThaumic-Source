@@ -1,40 +1,142 @@
 {
   "replace": false,
   "values": [
-    "arcanelocomotion:arcane_steel_plating_slab",
-    "arcanelocomotion:void_steel_plating_slab",
-    "arcanelocomotion:greatwood_sleepers_slab",
-    "arcanelocomotion:runed_abyssal_bricks_slab",
-    "arcanelocomotion:runed_quarried_bricks_slab",
-    "arcanelocomotion:thaumium_banded_bricks_slab",
-    "arcanelocomotion:arcane_steel_tread_plating_slab",
-    "arcanelocomotion:void_steel_tread_plating_slab",
-    "arcanelocomotion:bleached_bone_bricks_slab",
-    "arcanelocomotion:runed_bleached_bone_bricks_slab",
-    "arcanelocomotion:bloodstained_bricks_slab",
-    "arcanelocomotion:runed_bloodstained_bricks_slab",
-    "arcanelocomotion:frostbound_bricks_slab",
-    "arcanelocomotion:runed_frostbound_bricks_slab",
-    "arcanelocomotion:infernal_bricks_slab",
-    "arcanelocomotion:runed_infernal_bricks_slab",
-    "arcanelocomotion:jaded_bricks_slab",
-    "arcanelocomotion:runed_jaded_bricks_slab",
-    "arcanelocomotion:nether_stone_bricks_slab",
-    "arcanelocomotion:runed_nether_stone_bricks_slab",
-    "arcanelocomotion:red_nether_stone_bricks_slab",
-    "arcanelocomotion:runed_red_nether_stone_bricks_slab",
-    "arcanelocomotion:pearlized_bricks_slab",
-    "arcanelocomotion:runed_pearlized_bricks_slab",
-    "arcanelocomotion:sandy_bricks_slab",
-    "arcanelocomotion:runed_sandy_bricks_slab",
-    "arcanelocomotion:steel_plating_slab",
-    "arcanelocomotion:steel_tread_plating_slab",
-    "arcanelocomotion:bronze_plating_slab",
-    "arcanelocomotion:bronze_tread_plating_slab",
-    "arcanelocomotion:brass_plating_slab",
-    "arcanelocomotion:brass_tread_plating_slab",
-    "arcanelocomotion:zinc_plating_slab",
-    "arcanelocomotion:zinc_tread_plating_slab",
+    {
+      "id": "arcanelocomotion:arcane_steel_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:void_steel_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:greatwood_sleepers_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:runed_abyssal_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:runed_quarried_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:thaumium_banded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:arcane_steel_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:void_steel_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:bleached_bone_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:runed_bleached_bone_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:bloodstained_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:runed_bloodstained_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:frostbound_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:runed_frostbound_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:infernal_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:runed_infernal_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:jaded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:runed_jaded_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:nether_stone_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:runed_nether_stone_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:red_nether_stone_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:runed_red_nether_stone_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:pearlized_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:runed_pearlized_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:sandy_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:runed_sandy_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:steel_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:steel_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:bronze_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:bronze_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:brass_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:brass_tread_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:zinc_plating_slab",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:zinc_tread_plating_slab",
+      "required": false
+    },
     {
       "id": "arcanelocomotion:metallurgy_adamantine_plating_slab",
       "required": false

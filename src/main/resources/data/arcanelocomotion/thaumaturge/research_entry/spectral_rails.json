@@ -1,4 +1,12 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "spectral_rail_rod"
+      ]
+    }
+  ],
   "category": "arcanelocomotion:railcraft",
   "name": "research.arcanelocomotion.spectral_rails.title",
   "parents": [

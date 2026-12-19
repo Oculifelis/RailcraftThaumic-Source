@@ -1,8 +1,14 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "occultism"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "iesnium_banded_bricks"
+      ]
     }
   ],
   "type": "railcraft:rolling",

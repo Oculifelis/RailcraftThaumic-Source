@@ -1,4 +1,13 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "runed_abyssal_bricks",
+        "runed_abyssal_bricks_slab"
+      ]
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": {
     "item": "arcanelocomotion:runed_abyssal_bricks"

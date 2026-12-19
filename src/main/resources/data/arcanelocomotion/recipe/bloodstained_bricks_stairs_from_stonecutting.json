@@ -1,4 +1,13 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "bloodstained_bricks",
+        "bloodstained_bricks_stairs"
+      ]
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": {
     "item": "arcanelocomotion:bloodstained_bricks"

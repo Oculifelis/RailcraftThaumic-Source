@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "metallurgy"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "metallurgy_lutetium_banded_bricks",
+        "metallurgy_lutetium_banded_bricks_wall"
+      ]
     }
   ],
   "type": "minecraft:stonecutting",

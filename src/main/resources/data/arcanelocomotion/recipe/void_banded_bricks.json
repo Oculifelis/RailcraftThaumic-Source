@@ -1,4 +1,12 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "void_banded_bricks"
+      ]
+    }
+  ],
   "type": "railcraft:rolling",
   "key": {
     "S": {

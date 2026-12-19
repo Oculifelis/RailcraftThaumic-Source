@@ -23,10 +23,18 @@ public final class RTClient {
 
     @SubscribeEvent
     static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
-        event.registerEntityRenderer(RTRegistry.THAUMIC_STEAM_LOCOMOTIVE.get(), SteamLocomotiveRenderer::new);
-        event.registerEntityRenderer(RTRegistry.AURA_LOCOMOTIVE.get(), ElectricLocomotiveRenderer::new);
-        event.registerEntityRenderer(RTRegistry.ESSENTIA_TANK_CART.get(), ctx -> new MinecartRenderer<>(ctx, ModelLayers.MINECART));
-        event.registerEntityRenderer(RTRegistry.ELDRITCH_CART.get(), ctx -> new MinecartRenderer<>(ctx, ModelLayers.MINECART));
+        if (RTRegistry.THAUMIC_STEAM_LOCOMOTIVE.isBound()) {
+            event.registerEntityRenderer(RTRegistry.THAUMIC_STEAM_LOCOMOTIVE.get(), SteamLocomotiveRenderer::new);
+        }
+        if (RTRegistry.AURA_LOCOMOTIVE.isBound()) {
+            event.registerEntityRenderer(RTRegistry.AURA_LOCOMOTIVE.get(), ElectricLocomotiveRenderer::new);
+        }
+        if (RTRegistry.ESSENTIA_TANK_CART.isBound()) {
+            event.registerEntityRenderer(RTRegistry.ESSENTIA_TANK_CART.get(), ctx -> new MinecartRenderer<>(ctx, ModelLayers.MINECART));
+        }
+        if (RTRegistry.ELDRITCH_CART.isBound()) {
+            event.registerEntityRenderer(RTRegistry.ELDRITCH_CART.get(), ctx -> new MinecartRenderer<>(ctx, ModelLayers.MINECART));
+        }
     }
 
     /** Layer 0 takes the primary paint, layer 1 the secondary, like Railcraft's own locomotive items. */

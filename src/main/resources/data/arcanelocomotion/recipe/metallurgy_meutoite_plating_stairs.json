@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "metallurgy"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "metallurgy_meutoite_plating",
+        "metallurgy_meutoite_plating_stairs"
+      ]
     }
   ],
   "type": "minecraft:crafting_shaped",

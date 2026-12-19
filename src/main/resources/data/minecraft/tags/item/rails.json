@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "arcanelocomotion:arcane_booster_track",
-    "arcanelocomotion:eldritch_rail"
+    {
+      "id": "arcanelocomotion:arcane_booster_track",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:eldritch_rail",
+      "required": false
+    }
   ]
 }

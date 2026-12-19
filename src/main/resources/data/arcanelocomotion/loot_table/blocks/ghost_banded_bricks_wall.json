@@ -1,8 +1,14 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "iceandfire"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "ghost_banded_bricks_wall"
+      ]
     }
   ],
   "type": "minecraft:block",

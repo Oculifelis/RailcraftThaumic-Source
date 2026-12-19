@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "metallurgy"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "metallurgy_vyroxeres_plating",
+        "metallurgy_vyroxeres_plating_wall"
+      ]
     }
   ],
   "type": "minecraft:stonecutting",

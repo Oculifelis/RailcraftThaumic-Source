@@ -23,6 +23,9 @@ public final class RTTooltips {
 
     @SubscribeEvent
     static void clientSetup(FMLClientSetupEvent event) {
+        if (!RTRegistry.SPECTRAL_RAIL_ROD.isBound()) {
+            return;
+        }
         Tooltips.details((stack, lines) -> {
             if (!stack.is(RTRegistry.SPECTRAL_RAIL_ROD.get())) {
                 return;

@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "undergarden"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "froststeel_banded_bricks",
+        "froststeel_banded_bricks_stairs"
+      ]
     }
   ],
   "type": "minecraft:crafting_shaped",

@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "iceandfire"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "dragonsteel_lightning_banded_bricks",
+        "dragonsteel_lightning_banded_bricks_wall"
+      ]
     }
   ],
   "type": "minecraft:crafting_shaped",

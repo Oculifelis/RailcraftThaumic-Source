@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "betterend"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "aeternium_banded_bricks",
+        "aeternium_banded_bricks_wall"
+      ]
     }
   ],
   "type": "minecraft:stonecutting",

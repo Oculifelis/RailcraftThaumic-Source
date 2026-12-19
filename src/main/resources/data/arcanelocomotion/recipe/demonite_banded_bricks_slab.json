@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "neovitae"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "demonite_banded_bricks",
+        "demonite_banded_bricks_slab"
+      ]
     }
   ],
   "type": "minecraft:crafting_shaped",
