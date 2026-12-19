@@ -1,8 +1,14 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "fieldframe"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "steel_plating"
+      ]
     }
   ],
   "type": "minecraft:crafting_shaped",

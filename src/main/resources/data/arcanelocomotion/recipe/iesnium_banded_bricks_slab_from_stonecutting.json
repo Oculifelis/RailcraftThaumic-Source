@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "occultism"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "iesnium_banded_bricks",
+        "iesnium_banded_bricks_slab"
+      ]
     }
   ],
   "type": "minecraft:stonecutting",

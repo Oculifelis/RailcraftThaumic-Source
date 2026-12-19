@@ -1,4 +1,13 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "arcane_steel_plating",
+        "arcane_steel_tread_plating"
+      ]
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {

@@ -1,4 +1,12 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "bleached_bone_bricks_wall"
+      ]
+    }
+  ],
   "type": "minecraft:block",
   "random_sequence": "arcanelocomotion:blocks/bleached_bone_bricks_wall",
   "pools": [

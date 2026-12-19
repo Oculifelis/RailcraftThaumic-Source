@@ -1,4 +1,12 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "aura_locomotive"
+      ]
+    }
+  ],
   "category": "arcanelocomotion:railcraft",
   "name": "research.arcanelocomotion.aura_locomotive.title",
   "parents": [

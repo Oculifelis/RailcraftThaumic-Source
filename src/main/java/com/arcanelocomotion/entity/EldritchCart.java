@@ -15,6 +15,7 @@ import net.minecraft.world.entity.Mob;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import org.jspecify.annotations.Nullable;
 
@@ -81,7 +82,8 @@ public class EldritchCart extends net.minecraft.world.entity.vehicle.minecart.Mi
     /** Its floor is a slab of runed abyssal brick, so it reads as eldritch make without its own entity texture. */
     @Override
     public BlockState getDefaultDisplayBlockState() {
-        return RTRegistry.DECO.get(3).slab().get().defaultBlockState();
+        return RTRegistry.decoSet("runed_abyssal_bricks").map(d -> d.slab().get().defaultBlockState())
+                .orElse(Blocks.DEEPSLATE_BRICK_SLAB.defaultBlockState());
     }
 
     @Override

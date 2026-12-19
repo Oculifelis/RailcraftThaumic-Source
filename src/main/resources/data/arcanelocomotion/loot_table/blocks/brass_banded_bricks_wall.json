@@ -1,4 +1,12 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "brass_banded_bricks_wall"
+      ]
+    }
+  ],
   "type": "minecraft:block",
   "random_sequence": "arcanelocomotion:blocks/brass_banded_bricks_wall",
   "pools": [

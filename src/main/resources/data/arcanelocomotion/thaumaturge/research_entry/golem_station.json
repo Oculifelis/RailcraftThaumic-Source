@@ -1,4 +1,12 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "golem_station"
+      ]
+    }
+  ],
   "category": "arcanelocomotion:railcraft",
   "name": "research.arcanelocomotion.golem_station.title",
   "parents": [

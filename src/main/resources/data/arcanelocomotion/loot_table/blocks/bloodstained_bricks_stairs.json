@@ -1,4 +1,12 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "bloodstained_bricks_stairs"
+      ]
+    }
+  ],
   "type": "minecraft:block",
   "random_sequence": "arcanelocomotion:blocks/bloodstained_bricks_stairs",
   "pools": [

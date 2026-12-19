@@ -1,8 +1,14 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "twilightforest"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "ironwood_banded_bricks"
+      ]
     }
   ],
   "type": "railcraft:rolling",

@@ -1,4 +1,13 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "void_banded_bricks",
+        "void_banded_bricks_slab"
+      ]
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "arcanelocomotion:void_banded_bricks",
   "result": {

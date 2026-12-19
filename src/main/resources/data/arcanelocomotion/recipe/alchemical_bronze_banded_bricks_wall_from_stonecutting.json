@@ -1,4 +1,13 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "alchemical_bronze_banded_bricks",
+        "alchemical_bronze_banded_bricks_wall"
+      ]
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "arcanelocomotion:alchemical_bronze_banded_bricks",
   "result": {

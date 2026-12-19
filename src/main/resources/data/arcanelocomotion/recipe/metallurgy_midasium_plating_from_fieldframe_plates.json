@@ -1,12 +1,18 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "metallurgy"
     },
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "fieldframe"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "metallurgy_midasium_plating"
+      ]
     }
   ],
   "type": "minecraft:crafting_shaped",

@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "metallurgy"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "metallurgy_prometheum_banded_bricks",
+        "metallurgy_prometheum_banded_bricks_slab"
+      ]
     }
   ],
   "type": "minecraft:crafting_shaped",

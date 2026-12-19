@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "twilightforest"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "steeleaf_banded_bricks",
+        "steeleaf_banded_bricks_slab"
+      ]
     }
   ],
   "type": "minecraft:crafting_shaped",

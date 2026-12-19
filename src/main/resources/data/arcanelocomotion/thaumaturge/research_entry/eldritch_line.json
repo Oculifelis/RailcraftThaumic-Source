@@ -1,4 +1,12 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "eldritch_cart"
+      ]
+    }
+  ],
   "category": "arcanelocomotion:railcraft",
   "name": "research.arcanelocomotion.eldritch_line.title",
   "parents": [

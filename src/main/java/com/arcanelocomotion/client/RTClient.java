@@ -13,7 +13,7 @@ import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 
 /**
  * The locomotives borrow Railcraft Reborn's steam and electric models and their dyeable paint; the tank and eldritch
- * carts are vanilla minecarts showing their display block.
+ * carts are vanilla minecarts showing their display block. Parts switched off in the startup config have no renderer.
  */
 @EventBusSubscriber(modid = ArcaneLocomotion.MODID, value = Dist.CLIENT)
 public final class RTClient {
@@ -22,9 +22,17 @@ public final class RTClient {
 
     @SubscribeEvent
     static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
-        event.registerEntityRenderer(RTRegistry.THAUMIC_STEAM_LOCOMOTIVE.get(), SteamLocomotiveRenderer::new);
-        event.registerEntityRenderer(RTRegistry.AURA_LOCOMOTIVE.get(), ElectricLocomotiveRenderer::new);
-        event.registerEntityRenderer(RTRegistry.ESSENTIA_TANK_CART.get(), ctx -> new MinecartRenderer(ctx, ModelLayers.MINECART));
-        event.registerEntityRenderer(RTRegistry.ELDRITCH_CART.get(), ctx -> new MinecartRenderer(ctx, ModelLayers.MINECART));
+        if (RTRegistry.THAUMIC_STEAM_LOCOMOTIVE.isBound()) {
+            event.registerEntityRenderer(RTRegistry.THAUMIC_STEAM_LOCOMOTIVE.get(), SteamLocomotiveRenderer::new);
+        }
+        if (RTRegistry.AURA_LOCOMOTIVE.isBound()) {
+            event.registerEntityRenderer(RTRegistry.AURA_LOCOMOTIVE.get(), ElectricLocomotiveRenderer::new);
+        }
+        if (RTRegistry.ESSENTIA_TANK_CART.isBound()) {
+            event.registerEntityRenderer(RTRegistry.ESSENTIA_TANK_CART.get(), ctx -> new MinecartRenderer(ctx, ModelLayers.MINECART));
+        }
+        if (RTRegistry.ELDRITCH_CART.isBound()) {
+            event.registerEntityRenderer(RTRegistry.ELDRITCH_CART.get(), ctx -> new MinecartRenderer(ctx, ModelLayers.MINECART));
+        }
     }
 }

@@ -1,4 +1,13 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "void_steel_tread_plating",
+        "void_steel_tread_plating_slab"
+      ]
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "arcanelocomotion:void_steel_tread_plating",
   "result": {

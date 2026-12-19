@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "metallurgy"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "metallurgy_hepatizon_banded_bricks",
+        "metallurgy_hepatizon_banded_bricks_slab"
+      ]
     }
   ],
   "type": "minecraft:stonecutting",

@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "metallurgy"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "metallurgy_amordrine_plating",
+        "metallurgy_amordrine_plating_stairs"
+      ]
     }
   ],
   "type": "minecraft:stonecutting",

@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "thaumaturgicbases"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "thauminite_banded_bricks",
+        "thauminite_banded_bricks_slab"
+      ]
     }
   ],
   "type": "minecraft:stonecutting",

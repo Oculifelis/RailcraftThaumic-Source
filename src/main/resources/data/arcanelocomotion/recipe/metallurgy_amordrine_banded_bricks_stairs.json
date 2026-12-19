@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "metallurgy"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "metallurgy_amordrine_banded_bricks",
+        "metallurgy_amordrine_banded_bricks_stairs"
+      ]
     }
   ],
   "type": "minecraft:crafting_shaped",

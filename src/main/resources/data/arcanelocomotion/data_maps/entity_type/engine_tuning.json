@@ -1,8 +1,18 @@
 {
   "values": {
     "arcanelocomotion:aura_locomotive": {
-      "vis_per_request": 0.5,
-      "fuel_per_request": 400
+      "neoforge:conditions": [
+        {
+          "type": "arcanelocomotion:registered",
+          "ids": [
+            "aura_locomotive"
+          ]
+        }
+      ],
+      "neoforge:value": {
+        "vis_per_request": 0.5,
+        "fuel_per_request": 400
+      }
     }
   }
 }

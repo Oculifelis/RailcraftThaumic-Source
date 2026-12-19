@@ -1,4 +1,13 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "frostbound_bricks",
+        "frostbound_bricks_wall"
+      ]
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "arcanelocomotion:frostbound_bricks",
   "result": {

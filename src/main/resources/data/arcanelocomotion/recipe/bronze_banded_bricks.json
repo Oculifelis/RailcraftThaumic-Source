@@ -1,4 +1,12 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "bronze_banded_bricks"
+      ]
+    }
+  ],
   "type": "railcraft:rolling",
   "key": {
     "S": "minecraft:stone_bricks",

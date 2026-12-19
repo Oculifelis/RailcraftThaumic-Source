@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "twilightforest"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "fiery_banded_bricks",
+        "fiery_banded_bricks_stairs"
+      ]
     }
   ],
   "type": "minecraft:crafting_shaped",

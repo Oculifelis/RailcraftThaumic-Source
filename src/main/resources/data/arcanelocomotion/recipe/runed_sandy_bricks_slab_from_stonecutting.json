@@ -1,4 +1,13 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "runed_sandy_bricks",
+        "runed_sandy_bricks_slab"
+      ]
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "arcanelocomotion:runed_sandy_bricks",
   "result": {

@@ -1,8 +1,14 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "thaumaturgictinkerer"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "ichorium_banded_bricks_wall"
+      ]
     }
   ],
   "type": "minecraft:block",

@@ -1,12 +1,19 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "praxismechanica"
     },
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "neovitae"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "sacrificial_banded_bricks",
+        "sacrificial_banded_bricks_wall"
+      ]
     }
   ],
   "type": "minecraft:stonecutting",

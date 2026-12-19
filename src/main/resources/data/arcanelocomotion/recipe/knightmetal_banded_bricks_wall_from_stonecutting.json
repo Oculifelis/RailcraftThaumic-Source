@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "twilightforest"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "knightmetal_banded_bricks",
+        "knightmetal_banded_bricks_wall"
+      ]
     }
   ],
   "type": "minecraft:stonecutting",

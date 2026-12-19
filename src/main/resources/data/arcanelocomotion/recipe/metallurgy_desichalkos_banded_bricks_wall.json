@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "metallurgy"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "metallurgy_desichalkos_banded_bricks",
+        "metallurgy_desichalkos_banded_bricks_wall"
+      ]
     }
   ],
   "type": "minecraft:crafting_shaped",

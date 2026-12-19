@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "fieldframe"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "lumen_banded_bricks",
+        "lumen_banded_bricks_slab"
+      ]
     }
   ],
   "type": "minecraft:crafting_shaped",

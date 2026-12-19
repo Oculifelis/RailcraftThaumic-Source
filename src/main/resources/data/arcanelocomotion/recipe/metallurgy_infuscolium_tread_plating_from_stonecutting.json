@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "metallurgy"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "metallurgy_infuscolium_plating",
+        "metallurgy_infuscolium_tread_plating"
+      ]
     }
   ],
   "type": "minecraft:stonecutting",

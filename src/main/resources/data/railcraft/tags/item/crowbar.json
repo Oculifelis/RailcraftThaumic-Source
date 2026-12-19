@@ -1,6 +1,12 @@
 {
   "values": [
-    "arcanelocomotion:thaumium_crowbar",
-    "arcanelocomotion:void_crowbar"
+    {
+      "id": "arcanelocomotion:thaumium_crowbar",
+      "required": false
+    },
+    {
+      "id": "arcanelocomotion:void_crowbar",
+      "required": false
+    }
   ]
 }

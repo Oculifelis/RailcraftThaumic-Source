@@ -1,8 +1,15 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
+      "type": "arcanelocomotion:compat",
       "modid": "metallurgy"
+    },
+    {
+      "type": "arcanelocomotion:registered",
+      "ids": [
+        "metallurgy_kalendrite_tread_plating",
+        "metallurgy_kalendrite_tread_plating_slab"
+      ]
     }
   ],
   "type": "minecraft:crafting_shaped",
